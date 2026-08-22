@@ -1,0 +1,2392 @@
+.aqisa
+.version 0.1
+
+.text
+PAR {
+  X q13    ; lowered from QIR line 10
+  X q17    ; lowered from QIR line 11
+  X q18    ; lowered from QIR line 12
+  X q22    ; lowered from QIR line 13
+  X q24    ; lowered from QIR line 14
+  X q27    ; lowered from QIR line 15
+  X q28    ; lowered from QIR line 16
+  X q29    ; lowered from QIR line 17
+  X q32    ; lowered from QIR line 18
+  X q35    ; lowered from QIR line 19
+  H q0    ; lowered from QIR line 20
+  H q1    ; lowered from QIR line 21
+  H q2    ; lowered from QIR line 22
+  H q3    ; lowered from QIR line 23
+  H q4    ; lowered from QIR line 24
+}
+SYNC
+CCX q0, q12, q5    ; lowered from QIR line 25
+CCX q0, q12, q10    ; lowered from QIR line 26
+CCX q0, q10, q37    ; lowered from QIR line 27
+CCX q5, q37, q12    ; lowered from QIR line 28
+CCX q0, q10, q37    ; lowered from QIR line 29
+CCX q0, q13, q6    ; lowered from QIR line 30
+CCX q0, q13, q12    ; lowered from QIR line 31
+CCX q0, q12, q37    ; lowered from QIR line 32
+CCX q6, q37, q13    ; lowered from QIR line 33
+CCX q0, q12, q37    ; lowered from QIR line 34
+CCX q0, q14, q7    ; lowered from QIR line 35
+CCX q0, q14, q13    ; lowered from QIR line 36
+CCX q0, q13, q37    ; lowered from QIR line 37
+CCX q7, q37, q14    ; lowered from QIR line 38
+CCX q0, q13, q37    ; lowered from QIR line 39
+CCX q0, q15, q8    ; lowered from QIR line 40
+CCX q0, q15, q14    ; lowered from QIR line 41
+CCX q0, q14, q37    ; lowered from QIR line 42
+CCX q8, q37, q15    ; lowered from QIR line 43
+CCX q0, q14, q37    ; lowered from QIR line 44
+CCX q0, q16, q9    ; lowered from QIR line 45
+CCX q0, q16, q15    ; lowered from QIR line 46
+CCX q0, q15, q37    ; lowered from QIR line 47
+CCX q9, q37, q16    ; lowered from QIR line 48
+CCX q0, q15, q37    ; lowered from QIR line 49
+CCX q0, q16, q11    ; lowered from QIR line 50
+CCX q0, q15, q37    ; lowered from QIR line 51
+CCX q9, q37, q16    ; lowered from QIR line 52
+CCX q0, q15, q37    ; lowered from QIR line 53
+CCX q0, q16, q15    ; lowered from QIR line 54
+CCX q0, q15, q9    ; lowered from QIR line 55
+CCX q0, q14, q37    ; lowered from QIR line 56
+CCX q8, q37, q15    ; lowered from QIR line 57
+CCX q0, q14, q37    ; lowered from QIR line 58
+CCX q0, q15, q14    ; lowered from QIR line 59
+CCX q0, q14, q8    ; lowered from QIR line 60
+CCX q0, q13, q37    ; lowered from QIR line 61
+CCX q7, q37, q14    ; lowered from QIR line 62
+CCX q0, q13, q37    ; lowered from QIR line 63
+CCX q0, q14, q13    ; lowered from QIR line 64
+CCX q0, q13, q7    ; lowered from QIR line 65
+CCX q0, q12, q37    ; lowered from QIR line 66
+CCX q6, q37, q13    ; lowered from QIR line 67
+CCX q0, q12, q37    ; lowered from QIR line 68
+CCX q0, q13, q12    ; lowered from QIR line 69
+CCX q0, q12, q6    ; lowered from QIR line 70
+CCX q0, q10, q37    ; lowered from QIR line 71
+CCX q5, q37, q12    ; lowered from QIR line 72
+CCX q0, q10, q37    ; lowered from QIR line 73
+CCX q0, q12, q10    ; lowered from QIR line 74
+CCX q0, q10, q5    ; lowered from QIR line 75
+CCX q1, q17, q5    ; lowered from QIR line 76
+CCX q1, q17, q10    ; lowered from QIR line 77
+CCX q1, q10, q37    ; lowered from QIR line 78
+CCX q5, q37, q17    ; lowered from QIR line 79
+CCX q1, q10, q37    ; lowered from QIR line 80
+CCX q1, q18, q6    ; lowered from QIR line 81
+CCX q1, q18, q17    ; lowered from QIR line 82
+CCX q1, q17, q37    ; lowered from QIR line 83
+CCX q6, q37, q18    ; lowered from QIR line 84
+CCX q1, q17, q37    ; lowered from QIR line 85
+CCX q1, q19, q7    ; lowered from QIR line 86
+CCX q1, q19, q18    ; lowered from QIR line 87
+CCX q1, q18, q37    ; lowered from QIR line 88
+CCX q7, q37, q19    ; lowered from QIR line 89
+CCX q1, q18, q37    ; lowered from QIR line 90
+CCX q1, q20, q8    ; lowered from QIR line 91
+CCX q1, q20, q19    ; lowered from QIR line 92
+CCX q1, q19, q37    ; lowered from QIR line 93
+CCX q8, q37, q20    ; lowered from QIR line 94
+CCX q1, q19, q37    ; lowered from QIR line 95
+CCX q1, q21, q9    ; lowered from QIR line 96
+CCX q1, q21, q20    ; lowered from QIR line 97
+CCX q1, q20, q37    ; lowered from QIR line 98
+CCX q9, q37, q21    ; lowered from QIR line 99
+CCX q1, q20, q37    ; lowered from QIR line 100
+CCX q1, q21, q11    ; lowered from QIR line 101
+CCX q1, q20, q37    ; lowered from QIR line 102
+CCX q9, q37, q21    ; lowered from QIR line 103
+CCX q1, q20, q37    ; lowered from QIR line 104
+CCX q1, q21, q20    ; lowered from QIR line 105
+CCX q1, q20, q9    ; lowered from QIR line 106
+CCX q1, q19, q37    ; lowered from QIR line 107
+CCX q8, q37, q20    ; lowered from QIR line 108
+CCX q1, q19, q37    ; lowered from QIR line 109
+CCX q1, q20, q19    ; lowered from QIR line 110
+CCX q1, q19, q8    ; lowered from QIR line 111
+CCX q1, q18, q37    ; lowered from QIR line 112
+CCX q7, q37, q19    ; lowered from QIR line 113
+CCX q1, q18, q37    ; lowered from QIR line 114
+CCX q1, q19, q18    ; lowered from QIR line 115
+CCX q1, q18, q7    ; lowered from QIR line 116
+CCX q1, q17, q37    ; lowered from QIR line 117
+CCX q6, q37, q18    ; lowered from QIR line 118
+CCX q1, q17, q37    ; lowered from QIR line 119
+CCX q1, q18, q17    ; lowered from QIR line 120
+CCX q1, q17, q6    ; lowered from QIR line 121
+CCX q1, q10, q37    ; lowered from QIR line 122
+CCX q5, q37, q17    ; lowered from QIR line 123
+CCX q1, q10, q37    ; lowered from QIR line 124
+CCX q1, q17, q10    ; lowered from QIR line 125
+CCX q1, q10, q5    ; lowered from QIR line 126
+CCX q2, q22, q5    ; lowered from QIR line 127
+CCX q2, q22, q10    ; lowered from QIR line 128
+CCX q2, q10, q37    ; lowered from QIR line 129
+CCX q5, q37, q22    ; lowered from QIR line 130
+CCX q2, q10, q37    ; lowered from QIR line 131
+CCX q2, q23, q6    ; lowered from QIR line 132
+CCX q2, q23, q22    ; lowered from QIR line 133
+CCX q2, q22, q37    ; lowered from QIR line 134
+CCX q6, q37, q23    ; lowered from QIR line 135
+CCX q2, q22, q37    ; lowered from QIR line 136
+CCX q2, q24, q7    ; lowered from QIR line 137
+CCX q2, q24, q23    ; lowered from QIR line 138
+CCX q2, q23, q37    ; lowered from QIR line 139
+CCX q7, q37, q24    ; lowered from QIR line 140
+CCX q2, q23, q37    ; lowered from QIR line 141
+CCX q2, q25, q8    ; lowered from QIR line 142
+CCX q2, q25, q24    ; lowered from QIR line 143
+CCX q2, q24, q37    ; lowered from QIR line 144
+CCX q8, q37, q25    ; lowered from QIR line 145
+CCX q2, q24, q37    ; lowered from QIR line 146
+CCX q2, q26, q9    ; lowered from QIR line 147
+CCX q2, q26, q25    ; lowered from QIR line 148
+CCX q2, q25, q37    ; lowered from QIR line 149
+CCX q9, q37, q26    ; lowered from QIR line 150
+CCX q2, q25, q37    ; lowered from QIR line 151
+CCX q2, q26, q11    ; lowered from QIR line 152
+CCX q2, q25, q37    ; lowered from QIR line 153
+CCX q9, q37, q26    ; lowered from QIR line 154
+CCX q2, q25, q37    ; lowered from QIR line 155
+CCX q2, q26, q25    ; lowered from QIR line 156
+CCX q2, q25, q9    ; lowered from QIR line 157
+CCX q2, q24, q37    ; lowered from QIR line 158
+CCX q8, q37, q25    ; lowered from QIR line 159
+CCX q2, q24, q37    ; lowered from QIR line 160
+CCX q2, q25, q24    ; lowered from QIR line 161
+CCX q2, q24, q8    ; lowered from QIR line 162
+CCX q2, q23, q37    ; lowered from QIR line 163
+CCX q7, q37, q24    ; lowered from QIR line 164
+CCX q2, q23, q37    ; lowered from QIR line 165
+CCX q2, q24, q23    ; lowered from QIR line 166
+CCX q2, q23, q7    ; lowered from QIR line 167
+CCX q2, q22, q37    ; lowered from QIR line 168
+CCX q6, q37, q23    ; lowered from QIR line 169
+CCX q2, q22, q37    ; lowered from QIR line 170
+CCX q2, q23, q22    ; lowered from QIR line 171
+CCX q2, q22, q6    ; lowered from QIR line 172
+CCX q2, q10, q37    ; lowered from QIR line 173
+CCX q5, q37, q22    ; lowered from QIR line 174
+CCX q2, q10, q37    ; lowered from QIR line 175
+CCX q2, q22, q10    ; lowered from QIR line 176
+CCX q2, q10, q5    ; lowered from QIR line 177
+CCX q3, q27, q5    ; lowered from QIR line 178
+CCX q3, q27, q10    ; lowered from QIR line 179
+CCX q3, q10, q37    ; lowered from QIR line 180
+CCX q5, q37, q27    ; lowered from QIR line 181
+CCX q3, q10, q37    ; lowered from QIR line 182
+CCX q3, q28, q6    ; lowered from QIR line 183
+CCX q3, q28, q27    ; lowered from QIR line 184
+CCX q3, q27, q37    ; lowered from QIR line 185
+CCX q6, q37, q28    ; lowered from QIR line 186
+CCX q3, q27, q37    ; lowered from QIR line 187
+CCX q3, q29, q7    ; lowered from QIR line 188
+CCX q3, q29, q28    ; lowered from QIR line 189
+CCX q3, q28, q37    ; lowered from QIR line 190
+CCX q7, q37, q29    ; lowered from QIR line 191
+CCX q3, q28, q37    ; lowered from QIR line 192
+CCX q3, q30, q8    ; lowered from QIR line 193
+CCX q3, q30, q29    ; lowered from QIR line 194
+CCX q3, q29, q37    ; lowered from QIR line 195
+CCX q8, q37, q30    ; lowered from QIR line 196
+CCX q3, q29, q37    ; lowered from QIR line 197
+CCX q3, q31, q9    ; lowered from QIR line 198
+CCX q3, q31, q30    ; lowered from QIR line 199
+CCX q3, q30, q37    ; lowered from QIR line 200
+CCX q9, q37, q31    ; lowered from QIR line 201
+CCX q3, q30, q37    ; lowered from QIR line 202
+CCX q3, q31, q11    ; lowered from QIR line 203
+CCX q3, q30, q37    ; lowered from QIR line 204
+CCX q9, q37, q31    ; lowered from QIR line 205
+CCX q3, q30, q37    ; lowered from QIR line 206
+CCX q3, q31, q30    ; lowered from QIR line 207
+CCX q3, q30, q9    ; lowered from QIR line 208
+CCX q3, q29, q37    ; lowered from QIR line 209
+CCX q8, q37, q30    ; lowered from QIR line 210
+CCX q3, q29, q37    ; lowered from QIR line 211
+CCX q3, q30, q29    ; lowered from QIR line 212
+CCX q3, q29, q8    ; lowered from QIR line 213
+CCX q3, q28, q37    ; lowered from QIR line 214
+CCX q7, q37, q29    ; lowered from QIR line 215
+CCX q3, q28, q37    ; lowered from QIR line 216
+CCX q3, q29, q28    ; lowered from QIR line 217
+CCX q3, q28, q7    ; lowered from QIR line 218
+CCX q3, q27, q37    ; lowered from QIR line 219
+CCX q6, q37, q28    ; lowered from QIR line 220
+CCX q3, q27, q37    ; lowered from QIR line 221
+CCX q3, q28, q27    ; lowered from QIR line 222
+CCX q3, q27, q6    ; lowered from QIR line 223
+CCX q3, q10, q37    ; lowered from QIR line 224
+CCX q5, q37, q27    ; lowered from QIR line 225
+CCX q3, q10, q37    ; lowered from QIR line 226
+CCX q3, q27, q10    ; lowered from QIR line 227
+CCX q3, q10, q5    ; lowered from QIR line 228
+CCX q4, q32, q5    ; lowered from QIR line 229
+CCX q4, q32, q10    ; lowered from QIR line 230
+CCX q4, q10, q37    ; lowered from QIR line 231
+CCX q5, q37, q32    ; lowered from QIR line 232
+CCX q4, q10, q37    ; lowered from QIR line 233
+CCX q4, q33, q6    ; lowered from QIR line 234
+CCX q4, q33, q32    ; lowered from QIR line 235
+CCX q4, q32, q37    ; lowered from QIR line 236
+CCX q6, q37, q33    ; lowered from QIR line 237
+CCX q4, q32, q37    ; lowered from QIR line 238
+CCX q4, q34, q7    ; lowered from QIR line 239
+CCX q4, q34, q33    ; lowered from QIR line 240
+CCX q4, q33, q37    ; lowered from QIR line 241
+CCX q7, q37, q34    ; lowered from QIR line 242
+CCX q4, q33, q37    ; lowered from QIR line 243
+CCX q4, q35, q8    ; lowered from QIR line 244
+CCX q4, q35, q34    ; lowered from QIR line 245
+CCX q4, q34, q37    ; lowered from QIR line 246
+CCX q8, q37, q35    ; lowered from QIR line 247
+CCX q4, q34, q37    ; lowered from QIR line 248
+CCX q4, q36, q9    ; lowered from QIR line 249
+CCX q4, q36, q35    ; lowered from QIR line 250
+CCX q4, q35, q37    ; lowered from QIR line 251
+CCX q9, q37, q36    ; lowered from QIR line 252
+CCX q4, q35, q37    ; lowered from QIR line 253
+CCX q4, q36, q11    ; lowered from QIR line 254
+CCX q4, q35, q37    ; lowered from QIR line 255
+CCX q9, q37, q36    ; lowered from QIR line 256
+CCX q4, q35, q37    ; lowered from QIR line 257
+CCX q4, q36, q35    ; lowered from QIR line 258
+CCX q4, q35, q9    ; lowered from QIR line 259
+CCX q4, q34, q37    ; lowered from QIR line 260
+CCX q8, q37, q35    ; lowered from QIR line 261
+CCX q4, q34, q37    ; lowered from QIR line 262
+CCX q4, q35, q34    ; lowered from QIR line 263
+CCX q4, q34, q8    ; lowered from QIR line 264
+CCX q4, q33, q37    ; lowered from QIR line 265
+CCX q7, q37, q34    ; lowered from QIR line 266
+CCX q4, q33, q37    ; lowered from QIR line 267
+CCX q4, q34, q33    ; lowered from QIR line 268
+CCX q4, q33, q7    ; lowered from QIR line 269
+CCX q4, q32, q37    ; lowered from QIR line 270
+CCX q6, q37, q33    ; lowered from QIR line 271
+CCX q4, q32, q37    ; lowered from QIR line 272
+CCX q4, q33, q32    ; lowered from QIR line 273
+CCX q4, q32, q6    ; lowered from QIR line 274
+CCX q4, q10, q37    ; lowered from QIR line 275
+CCX q5, q37, q32    ; lowered from QIR line 276
+CCX q4, q10, q37    ; lowered from QIR line 277
+CCX q4, q32, q10    ; lowered from QIR line 278
+CCX q4, q10, q5    ; lowered from QIR line 279
+PAR {
+  X q5    ; lowered from QIR line 280
+  X q6    ; lowered from QIR line 281
+  X q7    ; lowered from QIR line 282
+  X q9    ; lowered from QIR line 283
+}
+SYNC
+PAR {
+  CCX q5, q6, q37    ; lowered from QIR line 284
+  CCX q7, q8, q38    ; lowered from QIR line 285
+  H q9    ; lowered from QIR line 286
+}
+SYNC
+CCX q38, q37, q9    ; lowered from QIR line 287
+PAR {
+  H q9    ; lowered from QIR line 288
+  CCX q7, q8, q38    ; lowered from QIR line 289
+  CCX q5, q6, q37    ; lowered from QIR line 290
+}
+SYNC
+PAR {
+  X q5    ; lowered from QIR line 291
+  X q6    ; lowered from QIR line 292
+  X q7    ; lowered from QIR line 293
+  X q9    ; lowered from QIR line 294
+}
+SYNC
+CCX q4, q10, q5    ; lowered from QIR line 295
+CCX q4, q32, q10    ; lowered from QIR line 296
+CCX q4, q10, q37    ; lowered from QIR line 297
+CCX q5, q37, q32    ; lowered from QIR line 298
+CCX q4, q10, q37    ; lowered from QIR line 299
+CCX q4, q32, q6    ; lowered from QIR line 300
+CCX q4, q33, q32    ; lowered from QIR line 301
+CCX q4, q32, q37    ; lowered from QIR line 302
+CCX q6, q37, q33    ; lowered from QIR line 303
+CCX q4, q32, q37    ; lowered from QIR line 304
+CCX q4, q33, q7    ; lowered from QIR line 305
+CCX q4, q34, q33    ; lowered from QIR line 306
+CCX q4, q33, q37    ; lowered from QIR line 307
+CCX q7, q37, q34    ; lowered from QIR line 308
+CCX q4, q33, q37    ; lowered from QIR line 309
+CCX q4, q34, q8    ; lowered from QIR line 310
+CCX q4, q35, q34    ; lowered from QIR line 311
+CCX q4, q34, q37    ; lowered from QIR line 312
+CCX q8, q37, q35    ; lowered from QIR line 313
+CCX q4, q34, q37    ; lowered from QIR line 314
+CCX q4, q35, q9    ; lowered from QIR line 315
+CCX q4, q36, q35    ; lowered from QIR line 316
+CCX q4, q35, q37    ; lowered from QIR line 317
+CCX q9, q37, q36    ; lowered from QIR line 318
+CCX q4, q35, q37    ; lowered from QIR line 319
+CCX q4, q36, q11    ; lowered from QIR line 320
+CCX q4, q35, q37    ; lowered from QIR line 321
+CCX q9, q37, q36    ; lowered from QIR line 322
+CCX q4, q35, q37    ; lowered from QIR line 323
+CCX q4, q36, q35    ; lowered from QIR line 324
+CCX q4, q36, q9    ; lowered from QIR line 325
+CCX q4, q34, q37    ; lowered from QIR line 326
+CCX q8, q37, q35    ; lowered from QIR line 327
+CCX q4, q34, q37    ; lowered from QIR line 328
+CCX q4, q35, q34    ; lowered from QIR line 329
+CCX q4, q35, q8    ; lowered from QIR line 330
+CCX q4, q33, q37    ; lowered from QIR line 331
+CCX q7, q37, q34    ; lowered from QIR line 332
+CCX q4, q33, q37    ; lowered from QIR line 333
+CCX q4, q34, q33    ; lowered from QIR line 334
+CCX q4, q34, q7    ; lowered from QIR line 335
+CCX q4, q32, q37    ; lowered from QIR line 336
+CCX q6, q37, q33    ; lowered from QIR line 337
+CCX q4, q32, q37    ; lowered from QIR line 338
+CCX q4, q33, q32    ; lowered from QIR line 339
+CCX q4, q33, q6    ; lowered from QIR line 340
+CCX q4, q10, q37    ; lowered from QIR line 341
+CCX q5, q37, q32    ; lowered from QIR line 342
+CCX q4, q10, q37    ; lowered from QIR line 343
+CCX q4, q32, q10    ; lowered from QIR line 344
+CCX q4, q32, q5    ; lowered from QIR line 345
+CCX q3, q10, q5    ; lowered from QIR line 346
+CCX q3, q27, q10    ; lowered from QIR line 347
+CCX q3, q10, q37    ; lowered from QIR line 348
+CCX q5, q37, q27    ; lowered from QIR line 349
+CCX q3, q10, q37    ; lowered from QIR line 350
+CCX q3, q27, q6    ; lowered from QIR line 351
+CCX q3, q28, q27    ; lowered from QIR line 352
+CCX q3, q27, q37    ; lowered from QIR line 353
+CCX q6, q37, q28    ; lowered from QIR line 354
+CCX q3, q27, q37    ; lowered from QIR line 355
+CCX q3, q28, q7    ; lowered from QIR line 356
+CCX q3, q29, q28    ; lowered from QIR line 357
+CCX q3, q28, q37    ; lowered from QIR line 358
+CCX q7, q37, q29    ; lowered from QIR line 359
+CCX q3, q28, q37    ; lowered from QIR line 360
+CCX q3, q29, q8    ; lowered from QIR line 361
+CCX q3, q30, q29    ; lowered from QIR line 362
+CCX q3, q29, q37    ; lowered from QIR line 363
+CCX q8, q37, q30    ; lowered from QIR line 364
+CCX q3, q29, q37    ; lowered from QIR line 365
+CCX q3, q30, q9    ; lowered from QIR line 366
+CCX q3, q31, q30    ; lowered from QIR line 367
+CCX q3, q30, q37    ; lowered from QIR line 368
+CCX q9, q37, q31    ; lowered from QIR line 369
+CCX q3, q30, q37    ; lowered from QIR line 370
+CCX q3, q31, q11    ; lowered from QIR line 371
+CCX q3, q30, q37    ; lowered from QIR line 372
+CCX q9, q37, q31    ; lowered from QIR line 373
+CCX q3, q30, q37    ; lowered from QIR line 374
+CCX q3, q31, q30    ; lowered from QIR line 375
+CCX q3, q31, q9    ; lowered from QIR line 376
+CCX q3, q29, q37    ; lowered from QIR line 377
+CCX q8, q37, q30    ; lowered from QIR line 378
+CCX q3, q29, q37    ; lowered from QIR line 379
+CCX q3, q30, q29    ; lowered from QIR line 380
+CCX q3, q30, q8    ; lowered from QIR line 381
+CCX q3, q28, q37    ; lowered from QIR line 382
+CCX q7, q37, q29    ; lowered from QIR line 383
+CCX q3, q28, q37    ; lowered from QIR line 384
+CCX q3, q29, q28    ; lowered from QIR line 385
+CCX q3, q29, q7    ; lowered from QIR line 386
+CCX q3, q27, q37    ; lowered from QIR line 387
+CCX q6, q37, q28    ; lowered from QIR line 388
+CCX q3, q27, q37    ; lowered from QIR line 389
+CCX q3, q28, q27    ; lowered from QIR line 390
+CCX q3, q28, q6    ; lowered from QIR line 391
+CCX q3, q10, q37    ; lowered from QIR line 392
+CCX q5, q37, q27    ; lowered from QIR line 393
+CCX q3, q10, q37    ; lowered from QIR line 394
+CCX q3, q27, q10    ; lowered from QIR line 395
+CCX q3, q27, q5    ; lowered from QIR line 396
+CCX q2, q10, q5    ; lowered from QIR line 397
+CCX q2, q22, q10    ; lowered from QIR line 398
+CCX q2, q10, q37    ; lowered from QIR line 399
+CCX q5, q37, q22    ; lowered from QIR line 400
+CCX q2, q10, q37    ; lowered from QIR line 401
+CCX q2, q22, q6    ; lowered from QIR line 402
+CCX q2, q23, q22    ; lowered from QIR line 403
+CCX q2, q22, q37    ; lowered from QIR line 404
+CCX q6, q37, q23    ; lowered from QIR line 405
+CCX q2, q22, q37    ; lowered from QIR line 406
+CCX q2, q23, q7    ; lowered from QIR line 407
+CCX q2, q24, q23    ; lowered from QIR line 408
+CCX q2, q23, q37    ; lowered from QIR line 409
+CCX q7, q37, q24    ; lowered from QIR line 410
+CCX q2, q23, q37    ; lowered from QIR line 411
+CCX q2, q24, q8    ; lowered from QIR line 412
+CCX q2, q25, q24    ; lowered from QIR line 413
+CCX q2, q24, q37    ; lowered from QIR line 414
+CCX q8, q37, q25    ; lowered from QIR line 415
+CCX q2, q24, q37    ; lowered from QIR line 416
+CCX q2, q25, q9    ; lowered from QIR line 417
+CCX q2, q26, q25    ; lowered from QIR line 418
+CCX q2, q25, q37    ; lowered from QIR line 419
+CCX q9, q37, q26    ; lowered from QIR line 420
+CCX q2, q25, q37    ; lowered from QIR line 421
+CCX q2, q26, q11    ; lowered from QIR line 422
+CCX q2, q25, q37    ; lowered from QIR line 423
+CCX q9, q37, q26    ; lowered from QIR line 424
+CCX q2, q25, q37    ; lowered from QIR line 425
+CCX q2, q26, q25    ; lowered from QIR line 426
+CCX q2, q26, q9    ; lowered from QIR line 427
+CCX q2, q24, q37    ; lowered from QIR line 428
+CCX q8, q37, q25    ; lowered from QIR line 429
+CCX q2, q24, q37    ; lowered from QIR line 430
+CCX q2, q25, q24    ; lowered from QIR line 431
+CCX q2, q25, q8    ; lowered from QIR line 432
+CCX q2, q23, q37    ; lowered from QIR line 433
+CCX q7, q37, q24    ; lowered from QIR line 434
+CCX q2, q23, q37    ; lowered from QIR line 435
+CCX q2, q24, q23    ; lowered from QIR line 436
+CCX q2, q24, q7    ; lowered from QIR line 437
+CCX q2, q22, q37    ; lowered from QIR line 438
+CCX q6, q37, q23    ; lowered from QIR line 439
+CCX q2, q22, q37    ; lowered from QIR line 440
+CCX q2, q23, q22    ; lowered from QIR line 441
+CCX q2, q23, q6    ; lowered from QIR line 442
+CCX q2, q10, q37    ; lowered from QIR line 443
+CCX q5, q37, q22    ; lowered from QIR line 444
+CCX q2, q10, q37    ; lowered from QIR line 445
+CCX q2, q22, q10    ; lowered from QIR line 446
+CCX q2, q22, q5    ; lowered from QIR line 447
+CCX q1, q10, q5    ; lowered from QIR line 448
+CCX q1, q17, q10    ; lowered from QIR line 449
+CCX q1, q10, q37    ; lowered from QIR line 450
+CCX q5, q37, q17    ; lowered from QIR line 451
+CCX q1, q10, q37    ; lowered from QIR line 452
+CCX q1, q17, q6    ; lowered from QIR line 453
+CCX q1, q18, q17    ; lowered from QIR line 454
+CCX q1, q17, q37    ; lowered from QIR line 455
+CCX q6, q37, q18    ; lowered from QIR line 456
+CCX q1, q17, q37    ; lowered from QIR line 457
+CCX q1, q18, q7    ; lowered from QIR line 458
+CCX q1, q19, q18    ; lowered from QIR line 459
+CCX q1, q18, q37    ; lowered from QIR line 460
+CCX q7, q37, q19    ; lowered from QIR line 461
+CCX q1, q18, q37    ; lowered from QIR line 462
+CCX q1, q19, q8    ; lowered from QIR line 463
+CCX q1, q20, q19    ; lowered from QIR line 464
+CCX q1, q19, q37    ; lowered from QIR line 465
+CCX q8, q37, q20    ; lowered from QIR line 466
+CCX q1, q19, q37    ; lowered from QIR line 467
+CCX q1, q20, q9    ; lowered from QIR line 468
+CCX q1, q21, q20    ; lowered from QIR line 469
+CCX q1, q20, q37    ; lowered from QIR line 470
+CCX q9, q37, q21    ; lowered from QIR line 471
+CCX q1, q20, q37    ; lowered from QIR line 472
+CCX q1, q21, q11    ; lowered from QIR line 473
+CCX q1, q20, q37    ; lowered from QIR line 474
+CCX q9, q37, q21    ; lowered from QIR line 475
+CCX q1, q20, q37    ; lowered from QIR line 476
+CCX q1, q21, q20    ; lowered from QIR line 477
+CCX q1, q21, q9    ; lowered from QIR line 478
+CCX q1, q19, q37    ; lowered from QIR line 479
+CCX q8, q37, q20    ; lowered from QIR line 480
+CCX q1, q19, q37    ; lowered from QIR line 481
+CCX q1, q20, q19    ; lowered from QIR line 482
+CCX q1, q20, q8    ; lowered from QIR line 483
+CCX q1, q18, q37    ; lowered from QIR line 484
+CCX q7, q37, q19    ; lowered from QIR line 485
+CCX q1, q18, q37    ; lowered from QIR line 486
+CCX q1, q19, q18    ; lowered from QIR line 487
+CCX q1, q19, q7    ; lowered from QIR line 488
+CCX q1, q17, q37    ; lowered from QIR line 489
+CCX q6, q37, q18    ; lowered from QIR line 490
+CCX q1, q17, q37    ; lowered from QIR line 491
+CCX q1, q18, q17    ; lowered from QIR line 492
+CCX q1, q18, q6    ; lowered from QIR line 493
+CCX q1, q10, q37    ; lowered from QIR line 494
+CCX q5, q37, q17    ; lowered from QIR line 495
+CCX q1, q10, q37    ; lowered from QIR line 496
+CCX q1, q17, q10    ; lowered from QIR line 497
+CCX q1, q17, q5    ; lowered from QIR line 498
+CCX q0, q10, q5    ; lowered from QIR line 499
+CCX q0, q12, q10    ; lowered from QIR line 500
+CCX q0, q10, q37    ; lowered from QIR line 501
+CCX q5, q37, q12    ; lowered from QIR line 502
+CCX q0, q10, q37    ; lowered from QIR line 503
+CCX q0, q12, q6    ; lowered from QIR line 504
+CCX q0, q13, q12    ; lowered from QIR line 505
+CCX q0, q12, q37    ; lowered from QIR line 506
+CCX q6, q37, q13    ; lowered from QIR line 507
+CCX q0, q12, q37    ; lowered from QIR line 508
+CCX q0, q13, q7    ; lowered from QIR line 509
+CCX q0, q14, q13    ; lowered from QIR line 510
+CCX q0, q13, q37    ; lowered from QIR line 511
+CCX q7, q37, q14    ; lowered from QIR line 512
+CCX q0, q13, q37    ; lowered from QIR line 513
+CCX q0, q14, q8    ; lowered from QIR line 514
+CCX q0, q15, q14    ; lowered from QIR line 515
+CCX q0, q14, q37    ; lowered from QIR line 516
+CCX q8, q37, q15    ; lowered from QIR line 517
+CCX q0, q14, q37    ; lowered from QIR line 518
+CCX q0, q15, q9    ; lowered from QIR line 519
+CCX q0, q16, q15    ; lowered from QIR line 520
+CCX q0, q15, q37    ; lowered from QIR line 521
+CCX q9, q37, q16    ; lowered from QIR line 522
+CCX q0, q15, q37    ; lowered from QIR line 523
+CCX q0, q16, q11    ; lowered from QIR line 524
+CCX q0, q15, q37    ; lowered from QIR line 525
+CCX q9, q37, q16    ; lowered from QIR line 526
+CCX q0, q15, q37    ; lowered from QIR line 527
+CCX q0, q16, q15    ; lowered from QIR line 528
+CCX q0, q16, q9    ; lowered from QIR line 529
+CCX q0, q14, q37    ; lowered from QIR line 530
+CCX q8, q37, q15    ; lowered from QIR line 531
+CCX q0, q14, q37    ; lowered from QIR line 532
+CCX q0, q15, q14    ; lowered from QIR line 533
+CCX q0, q15, q8    ; lowered from QIR line 534
+CCX q0, q13, q37    ; lowered from QIR line 535
+CCX q7, q37, q14    ; lowered from QIR line 536
+CCX q0, q13, q37    ; lowered from QIR line 537
+CCX q0, q14, q13    ; lowered from QIR line 538
+CCX q0, q14, q7    ; lowered from QIR line 539
+CCX q0, q12, q37    ; lowered from QIR line 540
+CCX q6, q37, q13    ; lowered from QIR line 541
+CCX q0, q12, q37    ; lowered from QIR line 542
+CCX q0, q13, q12    ; lowered from QIR line 543
+CCX q0, q13, q6    ; lowered from QIR line 544
+CCX q0, q10, q37    ; lowered from QIR line 545
+CCX q5, q37, q12    ; lowered from QIR line 546
+CCX q0, q10, q37    ; lowered from QIR line 547
+CCX q0, q12, q10    ; lowered from QIR line 548
+CCX q0, q12, q5    ; lowered from QIR line 549
+PAR {
+  H q0    ; lowered from QIR line 550
+  H q1    ; lowered from QIR line 551
+  H q2    ; lowered from QIR line 552
+  H q3    ; lowered from QIR line 553
+  H q4    ; lowered from QIR line 554
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 555
+  X q1    ; lowered from QIR line 556
+  X q2    ; lowered from QIR line 557
+  X q3    ; lowered from QIR line 558
+  X q4    ; lowered from QIR line 559
+}
+SYNC
+PAR {
+  CCX q0, q1, q37    ; lowered from QIR line 560
+  CCX q2, q3, q38    ; lowered from QIR line 561
+  H q4    ; lowered from QIR line 562
+}
+SYNC
+CCX q38, q37, q4    ; lowered from QIR line 563
+PAR {
+  H q4    ; lowered from QIR line 564
+  CCX q2, q3, q38    ; lowered from QIR line 565
+  CCX q0, q1, q37    ; lowered from QIR line 566
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 567
+  X q1    ; lowered from QIR line 568
+  X q2    ; lowered from QIR line 569
+  X q3    ; lowered from QIR line 570
+  X q4    ; lowered from QIR line 571
+}
+SYNC
+PAR {
+  H q0    ; lowered from QIR line 572
+  H q1    ; lowered from QIR line 573
+  H q2    ; lowered from QIR line 574
+  H q3    ; lowered from QIR line 575
+  H q4    ; lowered from QIR line 576
+}
+SYNC
+CCX q0, q12, q5    ; lowered from QIR line 577
+CCX q0, q12, q10    ; lowered from QIR line 578
+CCX q0, q10, q37    ; lowered from QIR line 579
+CCX q5, q37, q12    ; lowered from QIR line 580
+CCX q0, q10, q37    ; lowered from QIR line 581
+CCX q0, q13, q6    ; lowered from QIR line 582
+CCX q0, q13, q12    ; lowered from QIR line 583
+CCX q0, q12, q37    ; lowered from QIR line 584
+CCX q6, q37, q13    ; lowered from QIR line 585
+CCX q0, q12, q37    ; lowered from QIR line 586
+CCX q0, q14, q7    ; lowered from QIR line 587
+CCX q0, q14, q13    ; lowered from QIR line 588
+CCX q0, q13, q37    ; lowered from QIR line 589
+CCX q7, q37, q14    ; lowered from QIR line 590
+CCX q0, q13, q37    ; lowered from QIR line 591
+CCX q0, q15, q8    ; lowered from QIR line 592
+CCX q0, q15, q14    ; lowered from QIR line 593
+CCX q0, q14, q37    ; lowered from QIR line 594
+CCX q8, q37, q15    ; lowered from QIR line 595
+CCX q0, q14, q37    ; lowered from QIR line 596
+CCX q0, q16, q9    ; lowered from QIR line 597
+CCX q0, q16, q15    ; lowered from QIR line 598
+CCX q0, q15, q37    ; lowered from QIR line 599
+CCX q9, q37, q16    ; lowered from QIR line 600
+CCX q0, q15, q37    ; lowered from QIR line 601
+CCX q0, q16, q11    ; lowered from QIR line 602
+CCX q0, q15, q37    ; lowered from QIR line 603
+CCX q9, q37, q16    ; lowered from QIR line 604
+CCX q0, q15, q37    ; lowered from QIR line 605
+CCX q0, q16, q15    ; lowered from QIR line 606
+CCX q0, q15, q9    ; lowered from QIR line 607
+CCX q0, q14, q37    ; lowered from QIR line 608
+CCX q8, q37, q15    ; lowered from QIR line 609
+CCX q0, q14, q37    ; lowered from QIR line 610
+CCX q0, q15, q14    ; lowered from QIR line 611
+CCX q0, q14, q8    ; lowered from QIR line 612
+CCX q0, q13, q37    ; lowered from QIR line 613
+CCX q7, q37, q14    ; lowered from QIR line 614
+CCX q0, q13, q37    ; lowered from QIR line 615
+CCX q0, q14, q13    ; lowered from QIR line 616
+CCX q0, q13, q7    ; lowered from QIR line 617
+CCX q0, q12, q37    ; lowered from QIR line 618
+CCX q6, q37, q13    ; lowered from QIR line 619
+CCX q0, q12, q37    ; lowered from QIR line 620
+CCX q0, q13, q12    ; lowered from QIR line 621
+CCX q0, q12, q6    ; lowered from QIR line 622
+CCX q0, q10, q37    ; lowered from QIR line 623
+CCX q5, q37, q12    ; lowered from QIR line 624
+CCX q0, q10, q37    ; lowered from QIR line 625
+CCX q0, q12, q10    ; lowered from QIR line 626
+CCX q0, q10, q5    ; lowered from QIR line 627
+CCX q1, q17, q5    ; lowered from QIR line 628
+CCX q1, q17, q10    ; lowered from QIR line 629
+CCX q1, q10, q37    ; lowered from QIR line 630
+CCX q5, q37, q17    ; lowered from QIR line 631
+CCX q1, q10, q37    ; lowered from QIR line 632
+CCX q1, q18, q6    ; lowered from QIR line 633
+CCX q1, q18, q17    ; lowered from QIR line 634
+CCX q1, q17, q37    ; lowered from QIR line 635
+CCX q6, q37, q18    ; lowered from QIR line 636
+CCX q1, q17, q37    ; lowered from QIR line 637
+CCX q1, q19, q7    ; lowered from QIR line 638
+CCX q1, q19, q18    ; lowered from QIR line 639
+CCX q1, q18, q37    ; lowered from QIR line 640
+CCX q7, q37, q19    ; lowered from QIR line 641
+CCX q1, q18, q37    ; lowered from QIR line 642
+CCX q1, q20, q8    ; lowered from QIR line 643
+CCX q1, q20, q19    ; lowered from QIR line 644
+CCX q1, q19, q37    ; lowered from QIR line 645
+CCX q8, q37, q20    ; lowered from QIR line 646
+CCX q1, q19, q37    ; lowered from QIR line 647
+CCX q1, q21, q9    ; lowered from QIR line 648
+CCX q1, q21, q20    ; lowered from QIR line 649
+CCX q1, q20, q37    ; lowered from QIR line 650
+CCX q9, q37, q21    ; lowered from QIR line 651
+CCX q1, q20, q37    ; lowered from QIR line 652
+CCX q1, q21, q11    ; lowered from QIR line 653
+CCX q1, q20, q37    ; lowered from QIR line 654
+CCX q9, q37, q21    ; lowered from QIR line 655
+CCX q1, q20, q37    ; lowered from QIR line 656
+CCX q1, q21, q20    ; lowered from QIR line 657
+CCX q1, q20, q9    ; lowered from QIR line 658
+CCX q1, q19, q37    ; lowered from QIR line 659
+CCX q8, q37, q20    ; lowered from QIR line 660
+CCX q1, q19, q37    ; lowered from QIR line 661
+CCX q1, q20, q19    ; lowered from QIR line 662
+CCX q1, q19, q8    ; lowered from QIR line 663
+CCX q1, q18, q37    ; lowered from QIR line 664
+CCX q7, q37, q19    ; lowered from QIR line 665
+CCX q1, q18, q37    ; lowered from QIR line 666
+CCX q1, q19, q18    ; lowered from QIR line 667
+CCX q1, q18, q7    ; lowered from QIR line 668
+CCX q1, q17, q37    ; lowered from QIR line 669
+CCX q6, q37, q18    ; lowered from QIR line 670
+CCX q1, q17, q37    ; lowered from QIR line 671
+CCX q1, q18, q17    ; lowered from QIR line 672
+CCX q1, q17, q6    ; lowered from QIR line 673
+CCX q1, q10, q37    ; lowered from QIR line 674
+CCX q5, q37, q17    ; lowered from QIR line 675
+CCX q1, q10, q37    ; lowered from QIR line 676
+CCX q1, q17, q10    ; lowered from QIR line 677
+CCX q1, q10, q5    ; lowered from QIR line 678
+CCX q2, q22, q5    ; lowered from QIR line 679
+CCX q2, q22, q10    ; lowered from QIR line 680
+CCX q2, q10, q37    ; lowered from QIR line 681
+CCX q5, q37, q22    ; lowered from QIR line 682
+CCX q2, q10, q37    ; lowered from QIR line 683
+CCX q2, q23, q6    ; lowered from QIR line 684
+CCX q2, q23, q22    ; lowered from QIR line 685
+CCX q2, q22, q37    ; lowered from QIR line 686
+CCX q6, q37, q23    ; lowered from QIR line 687
+CCX q2, q22, q37    ; lowered from QIR line 688
+CCX q2, q24, q7    ; lowered from QIR line 689
+CCX q2, q24, q23    ; lowered from QIR line 690
+CCX q2, q23, q37    ; lowered from QIR line 691
+CCX q7, q37, q24    ; lowered from QIR line 692
+CCX q2, q23, q37    ; lowered from QIR line 693
+CCX q2, q25, q8    ; lowered from QIR line 694
+CCX q2, q25, q24    ; lowered from QIR line 695
+CCX q2, q24, q37    ; lowered from QIR line 696
+CCX q8, q37, q25    ; lowered from QIR line 697
+CCX q2, q24, q37    ; lowered from QIR line 698
+CCX q2, q26, q9    ; lowered from QIR line 699
+CCX q2, q26, q25    ; lowered from QIR line 700
+CCX q2, q25, q37    ; lowered from QIR line 701
+CCX q9, q37, q26    ; lowered from QIR line 702
+CCX q2, q25, q37    ; lowered from QIR line 703
+CCX q2, q26, q11    ; lowered from QIR line 704
+CCX q2, q25, q37    ; lowered from QIR line 705
+CCX q9, q37, q26    ; lowered from QIR line 706
+CCX q2, q25, q37    ; lowered from QIR line 707
+CCX q2, q26, q25    ; lowered from QIR line 708
+CCX q2, q25, q9    ; lowered from QIR line 709
+CCX q2, q24, q37    ; lowered from QIR line 710
+CCX q8, q37, q25    ; lowered from QIR line 711
+CCX q2, q24, q37    ; lowered from QIR line 712
+CCX q2, q25, q24    ; lowered from QIR line 713
+CCX q2, q24, q8    ; lowered from QIR line 714
+CCX q2, q23, q37    ; lowered from QIR line 715
+CCX q7, q37, q24    ; lowered from QIR line 716
+CCX q2, q23, q37    ; lowered from QIR line 717
+CCX q2, q24, q23    ; lowered from QIR line 718
+CCX q2, q23, q7    ; lowered from QIR line 719
+CCX q2, q22, q37    ; lowered from QIR line 720
+CCX q6, q37, q23    ; lowered from QIR line 721
+CCX q2, q22, q37    ; lowered from QIR line 722
+CCX q2, q23, q22    ; lowered from QIR line 723
+CCX q2, q22, q6    ; lowered from QIR line 724
+CCX q2, q10, q37    ; lowered from QIR line 725
+CCX q5, q37, q22    ; lowered from QIR line 726
+CCX q2, q10, q37    ; lowered from QIR line 727
+CCX q2, q22, q10    ; lowered from QIR line 728
+CCX q2, q10, q5    ; lowered from QIR line 729
+CCX q3, q27, q5    ; lowered from QIR line 730
+CCX q3, q27, q10    ; lowered from QIR line 731
+CCX q3, q10, q37    ; lowered from QIR line 732
+CCX q5, q37, q27    ; lowered from QIR line 733
+CCX q3, q10, q37    ; lowered from QIR line 734
+CCX q3, q28, q6    ; lowered from QIR line 735
+CCX q3, q28, q27    ; lowered from QIR line 736
+CCX q3, q27, q37    ; lowered from QIR line 737
+CCX q6, q37, q28    ; lowered from QIR line 738
+CCX q3, q27, q37    ; lowered from QIR line 739
+CCX q3, q29, q7    ; lowered from QIR line 740
+CCX q3, q29, q28    ; lowered from QIR line 741
+CCX q3, q28, q37    ; lowered from QIR line 742
+CCX q7, q37, q29    ; lowered from QIR line 743
+CCX q3, q28, q37    ; lowered from QIR line 744
+CCX q3, q30, q8    ; lowered from QIR line 745
+CCX q3, q30, q29    ; lowered from QIR line 746
+CCX q3, q29, q37    ; lowered from QIR line 747
+CCX q8, q37, q30    ; lowered from QIR line 748
+CCX q3, q29, q37    ; lowered from QIR line 749
+CCX q3, q31, q9    ; lowered from QIR line 750
+CCX q3, q31, q30    ; lowered from QIR line 751
+CCX q3, q30, q37    ; lowered from QIR line 752
+CCX q9, q37, q31    ; lowered from QIR line 753
+CCX q3, q30, q37    ; lowered from QIR line 754
+CCX q3, q31, q11    ; lowered from QIR line 755
+CCX q3, q30, q37    ; lowered from QIR line 756
+CCX q9, q37, q31    ; lowered from QIR line 757
+CCX q3, q30, q37    ; lowered from QIR line 758
+CCX q3, q31, q30    ; lowered from QIR line 759
+CCX q3, q30, q9    ; lowered from QIR line 760
+CCX q3, q29, q37    ; lowered from QIR line 761
+CCX q8, q37, q30    ; lowered from QIR line 762
+CCX q3, q29, q37    ; lowered from QIR line 763
+CCX q3, q30, q29    ; lowered from QIR line 764
+CCX q3, q29, q8    ; lowered from QIR line 765
+CCX q3, q28, q37    ; lowered from QIR line 766
+CCX q7, q37, q29    ; lowered from QIR line 767
+CCX q3, q28, q37    ; lowered from QIR line 768
+CCX q3, q29, q28    ; lowered from QIR line 769
+CCX q3, q28, q7    ; lowered from QIR line 770
+CCX q3, q27, q37    ; lowered from QIR line 771
+CCX q6, q37, q28    ; lowered from QIR line 772
+CCX q3, q27, q37    ; lowered from QIR line 773
+CCX q3, q28, q27    ; lowered from QIR line 774
+CCX q3, q27, q6    ; lowered from QIR line 775
+CCX q3, q10, q37    ; lowered from QIR line 776
+CCX q5, q37, q27    ; lowered from QIR line 777
+CCX q3, q10, q37    ; lowered from QIR line 778
+CCX q3, q27, q10    ; lowered from QIR line 779
+CCX q3, q10, q5    ; lowered from QIR line 780
+CCX q4, q32, q5    ; lowered from QIR line 781
+CCX q4, q32, q10    ; lowered from QIR line 782
+CCX q4, q10, q37    ; lowered from QIR line 783
+CCX q5, q37, q32    ; lowered from QIR line 784
+CCX q4, q10, q37    ; lowered from QIR line 785
+CCX q4, q33, q6    ; lowered from QIR line 786
+CCX q4, q33, q32    ; lowered from QIR line 787
+CCX q4, q32, q37    ; lowered from QIR line 788
+CCX q6, q37, q33    ; lowered from QIR line 789
+CCX q4, q32, q37    ; lowered from QIR line 790
+CCX q4, q34, q7    ; lowered from QIR line 791
+CCX q4, q34, q33    ; lowered from QIR line 792
+CCX q4, q33, q37    ; lowered from QIR line 793
+CCX q7, q37, q34    ; lowered from QIR line 794
+CCX q4, q33, q37    ; lowered from QIR line 795
+CCX q4, q35, q8    ; lowered from QIR line 796
+CCX q4, q35, q34    ; lowered from QIR line 797
+CCX q4, q34, q37    ; lowered from QIR line 798
+CCX q8, q37, q35    ; lowered from QIR line 799
+CCX q4, q34, q37    ; lowered from QIR line 800
+CCX q4, q36, q9    ; lowered from QIR line 801
+CCX q4, q36, q35    ; lowered from QIR line 802
+CCX q4, q35, q37    ; lowered from QIR line 803
+CCX q9, q37, q36    ; lowered from QIR line 804
+CCX q4, q35, q37    ; lowered from QIR line 805
+CCX q4, q36, q11    ; lowered from QIR line 806
+CCX q4, q35, q37    ; lowered from QIR line 807
+CCX q9, q37, q36    ; lowered from QIR line 808
+CCX q4, q35, q37    ; lowered from QIR line 809
+CCX q4, q36, q35    ; lowered from QIR line 810
+CCX q4, q35, q9    ; lowered from QIR line 811
+CCX q4, q34, q37    ; lowered from QIR line 812
+CCX q8, q37, q35    ; lowered from QIR line 813
+CCX q4, q34, q37    ; lowered from QIR line 814
+CCX q4, q35, q34    ; lowered from QIR line 815
+CCX q4, q34, q8    ; lowered from QIR line 816
+CCX q4, q33, q37    ; lowered from QIR line 817
+CCX q7, q37, q34    ; lowered from QIR line 818
+CCX q4, q33, q37    ; lowered from QIR line 819
+CCX q4, q34, q33    ; lowered from QIR line 820
+CCX q4, q33, q7    ; lowered from QIR line 821
+CCX q4, q32, q37    ; lowered from QIR line 822
+CCX q6, q37, q33    ; lowered from QIR line 823
+CCX q4, q32, q37    ; lowered from QIR line 824
+CCX q4, q33, q32    ; lowered from QIR line 825
+CCX q4, q32, q6    ; lowered from QIR line 826
+CCX q4, q10, q37    ; lowered from QIR line 827
+CCX q5, q37, q32    ; lowered from QIR line 828
+CCX q4, q10, q37    ; lowered from QIR line 829
+CCX q4, q32, q10    ; lowered from QIR line 830
+CCX q4, q10, q5    ; lowered from QIR line 831
+PAR {
+  X q5    ; lowered from QIR line 832
+  X q6    ; lowered from QIR line 833
+  X q7    ; lowered from QIR line 834
+  X q9    ; lowered from QIR line 835
+}
+SYNC
+PAR {
+  CCX q5, q6, q37    ; lowered from QIR line 836
+  CCX q7, q8, q38    ; lowered from QIR line 837
+  H q9    ; lowered from QIR line 838
+}
+SYNC
+CCX q38, q37, q9    ; lowered from QIR line 839
+PAR {
+  H q9    ; lowered from QIR line 840
+  CCX q7, q8, q38    ; lowered from QIR line 841
+  CCX q5, q6, q37    ; lowered from QIR line 842
+}
+SYNC
+PAR {
+  X q5    ; lowered from QIR line 843
+  X q6    ; lowered from QIR line 844
+  X q7    ; lowered from QIR line 845
+  X q9    ; lowered from QIR line 846
+}
+SYNC
+CCX q4, q10, q5    ; lowered from QIR line 847
+CCX q4, q32, q10    ; lowered from QIR line 848
+CCX q4, q10, q37    ; lowered from QIR line 849
+CCX q5, q37, q32    ; lowered from QIR line 850
+CCX q4, q10, q37    ; lowered from QIR line 851
+CCX q4, q32, q6    ; lowered from QIR line 852
+CCX q4, q33, q32    ; lowered from QIR line 853
+CCX q4, q32, q37    ; lowered from QIR line 854
+CCX q6, q37, q33    ; lowered from QIR line 855
+CCX q4, q32, q37    ; lowered from QIR line 856
+CCX q4, q33, q7    ; lowered from QIR line 857
+CCX q4, q34, q33    ; lowered from QIR line 858
+CCX q4, q33, q37    ; lowered from QIR line 859
+CCX q7, q37, q34    ; lowered from QIR line 860
+CCX q4, q33, q37    ; lowered from QIR line 861
+CCX q4, q34, q8    ; lowered from QIR line 862
+CCX q4, q35, q34    ; lowered from QIR line 863
+CCX q4, q34, q37    ; lowered from QIR line 864
+CCX q8, q37, q35    ; lowered from QIR line 865
+CCX q4, q34, q37    ; lowered from QIR line 866
+CCX q4, q35, q9    ; lowered from QIR line 867
+CCX q4, q36, q35    ; lowered from QIR line 868
+CCX q4, q35, q37    ; lowered from QIR line 869
+CCX q9, q37, q36    ; lowered from QIR line 870
+CCX q4, q35, q37    ; lowered from QIR line 871
+CCX q4, q36, q11    ; lowered from QIR line 872
+CCX q4, q35, q37    ; lowered from QIR line 873
+CCX q9, q37, q36    ; lowered from QIR line 874
+CCX q4, q35, q37    ; lowered from QIR line 875
+CCX q4, q36, q35    ; lowered from QIR line 876
+CCX q4, q36, q9    ; lowered from QIR line 877
+CCX q4, q34, q37    ; lowered from QIR line 878
+CCX q8, q37, q35    ; lowered from QIR line 879
+CCX q4, q34, q37    ; lowered from QIR line 880
+CCX q4, q35, q34    ; lowered from QIR line 881
+CCX q4, q35, q8    ; lowered from QIR line 882
+CCX q4, q33, q37    ; lowered from QIR line 883
+CCX q7, q37, q34    ; lowered from QIR line 884
+CCX q4, q33, q37    ; lowered from QIR line 885
+CCX q4, q34, q33    ; lowered from QIR line 886
+CCX q4, q34, q7    ; lowered from QIR line 887
+CCX q4, q32, q37    ; lowered from QIR line 888
+CCX q6, q37, q33    ; lowered from QIR line 889
+CCX q4, q32, q37    ; lowered from QIR line 890
+CCX q4, q33, q32    ; lowered from QIR line 891
+CCX q4, q33, q6    ; lowered from QIR line 892
+CCX q4, q10, q37    ; lowered from QIR line 893
+CCX q5, q37, q32    ; lowered from QIR line 894
+CCX q4, q10, q37    ; lowered from QIR line 895
+CCX q4, q32, q10    ; lowered from QIR line 896
+CCX q4, q32, q5    ; lowered from QIR line 897
+CCX q3, q10, q5    ; lowered from QIR line 898
+CCX q3, q27, q10    ; lowered from QIR line 899
+CCX q3, q10, q37    ; lowered from QIR line 900
+CCX q5, q37, q27    ; lowered from QIR line 901
+CCX q3, q10, q37    ; lowered from QIR line 902
+CCX q3, q27, q6    ; lowered from QIR line 903
+CCX q3, q28, q27    ; lowered from QIR line 904
+CCX q3, q27, q37    ; lowered from QIR line 905
+CCX q6, q37, q28    ; lowered from QIR line 906
+CCX q3, q27, q37    ; lowered from QIR line 907
+CCX q3, q28, q7    ; lowered from QIR line 908
+CCX q3, q29, q28    ; lowered from QIR line 909
+CCX q3, q28, q37    ; lowered from QIR line 910
+CCX q7, q37, q29    ; lowered from QIR line 911
+CCX q3, q28, q37    ; lowered from QIR line 912
+CCX q3, q29, q8    ; lowered from QIR line 913
+CCX q3, q30, q29    ; lowered from QIR line 914
+CCX q3, q29, q37    ; lowered from QIR line 915
+CCX q8, q37, q30    ; lowered from QIR line 916
+CCX q3, q29, q37    ; lowered from QIR line 917
+CCX q3, q30, q9    ; lowered from QIR line 918
+CCX q3, q31, q30    ; lowered from QIR line 919
+CCX q3, q30, q37    ; lowered from QIR line 920
+CCX q9, q37, q31    ; lowered from QIR line 921
+CCX q3, q30, q37    ; lowered from QIR line 922
+CCX q3, q31, q11    ; lowered from QIR line 923
+CCX q3, q30, q37    ; lowered from QIR line 924
+CCX q9, q37, q31    ; lowered from QIR line 925
+CCX q3, q30, q37    ; lowered from QIR line 926
+CCX q3, q31, q30    ; lowered from QIR line 927
+CCX q3, q31, q9    ; lowered from QIR line 928
+CCX q3, q29, q37    ; lowered from QIR line 929
+CCX q8, q37, q30    ; lowered from QIR line 930
+CCX q3, q29, q37    ; lowered from QIR line 931
+CCX q3, q30, q29    ; lowered from QIR line 932
+CCX q3, q30, q8    ; lowered from QIR line 933
+CCX q3, q28, q37    ; lowered from QIR line 934
+CCX q7, q37, q29    ; lowered from QIR line 935
+CCX q3, q28, q37    ; lowered from QIR line 936
+CCX q3, q29, q28    ; lowered from QIR line 937
+CCX q3, q29, q7    ; lowered from QIR line 938
+CCX q3, q27, q37    ; lowered from QIR line 939
+CCX q6, q37, q28    ; lowered from QIR line 940
+CCX q3, q27, q37    ; lowered from QIR line 941
+CCX q3, q28, q27    ; lowered from QIR line 942
+CCX q3, q28, q6    ; lowered from QIR line 943
+CCX q3, q10, q37    ; lowered from QIR line 944
+CCX q5, q37, q27    ; lowered from QIR line 945
+CCX q3, q10, q37    ; lowered from QIR line 946
+CCX q3, q27, q10    ; lowered from QIR line 947
+CCX q3, q27, q5    ; lowered from QIR line 948
+CCX q2, q10, q5    ; lowered from QIR line 949
+CCX q2, q22, q10    ; lowered from QIR line 950
+CCX q2, q10, q37    ; lowered from QIR line 951
+CCX q5, q37, q22    ; lowered from QIR line 952
+CCX q2, q10, q37    ; lowered from QIR line 953
+CCX q2, q22, q6    ; lowered from QIR line 954
+CCX q2, q23, q22    ; lowered from QIR line 955
+CCX q2, q22, q37    ; lowered from QIR line 956
+CCX q6, q37, q23    ; lowered from QIR line 957
+CCX q2, q22, q37    ; lowered from QIR line 958
+CCX q2, q23, q7    ; lowered from QIR line 959
+CCX q2, q24, q23    ; lowered from QIR line 960
+CCX q2, q23, q37    ; lowered from QIR line 961
+CCX q7, q37, q24    ; lowered from QIR line 962
+CCX q2, q23, q37    ; lowered from QIR line 963
+CCX q2, q24, q8    ; lowered from QIR line 964
+CCX q2, q25, q24    ; lowered from QIR line 965
+CCX q2, q24, q37    ; lowered from QIR line 966
+CCX q8, q37, q25    ; lowered from QIR line 967
+CCX q2, q24, q37    ; lowered from QIR line 968
+CCX q2, q25, q9    ; lowered from QIR line 969
+CCX q2, q26, q25    ; lowered from QIR line 970
+CCX q2, q25, q37    ; lowered from QIR line 971
+CCX q9, q37, q26    ; lowered from QIR line 972
+CCX q2, q25, q37    ; lowered from QIR line 973
+CCX q2, q26, q11    ; lowered from QIR line 974
+CCX q2, q25, q37    ; lowered from QIR line 975
+CCX q9, q37, q26    ; lowered from QIR line 976
+CCX q2, q25, q37    ; lowered from QIR line 977
+CCX q2, q26, q25    ; lowered from QIR line 978
+CCX q2, q26, q9    ; lowered from QIR line 979
+CCX q2, q24, q37    ; lowered from QIR line 980
+CCX q8, q37, q25    ; lowered from QIR line 981
+CCX q2, q24, q37    ; lowered from QIR line 982
+CCX q2, q25, q24    ; lowered from QIR line 983
+CCX q2, q25, q8    ; lowered from QIR line 984
+CCX q2, q23, q37    ; lowered from QIR line 985
+CCX q7, q37, q24    ; lowered from QIR line 986
+CCX q2, q23, q37    ; lowered from QIR line 987
+CCX q2, q24, q23    ; lowered from QIR line 988
+CCX q2, q24, q7    ; lowered from QIR line 989
+CCX q2, q22, q37    ; lowered from QIR line 990
+CCX q6, q37, q23    ; lowered from QIR line 991
+CCX q2, q22, q37    ; lowered from QIR line 992
+CCX q2, q23, q22    ; lowered from QIR line 993
+CCX q2, q23, q6    ; lowered from QIR line 994
+CCX q2, q10, q37    ; lowered from QIR line 995
+CCX q5, q37, q22    ; lowered from QIR line 996
+CCX q2, q10, q37    ; lowered from QIR line 997
+CCX q2, q22, q10    ; lowered from QIR line 998
+CCX q2, q22, q5    ; lowered from QIR line 999
+CCX q1, q10, q5    ; lowered from QIR line 1000
+CCX q1, q17, q10    ; lowered from QIR line 1001
+CCX q1, q10, q37    ; lowered from QIR line 1002
+CCX q5, q37, q17    ; lowered from QIR line 1003
+CCX q1, q10, q37    ; lowered from QIR line 1004
+CCX q1, q17, q6    ; lowered from QIR line 1005
+CCX q1, q18, q17    ; lowered from QIR line 1006
+CCX q1, q17, q37    ; lowered from QIR line 1007
+CCX q6, q37, q18    ; lowered from QIR line 1008
+CCX q1, q17, q37    ; lowered from QIR line 1009
+CCX q1, q18, q7    ; lowered from QIR line 1010
+CCX q1, q19, q18    ; lowered from QIR line 1011
+CCX q1, q18, q37    ; lowered from QIR line 1012
+CCX q7, q37, q19    ; lowered from QIR line 1013
+CCX q1, q18, q37    ; lowered from QIR line 1014
+CCX q1, q19, q8    ; lowered from QIR line 1015
+CCX q1, q20, q19    ; lowered from QIR line 1016
+CCX q1, q19, q37    ; lowered from QIR line 1017
+CCX q8, q37, q20    ; lowered from QIR line 1018
+CCX q1, q19, q37    ; lowered from QIR line 1019
+CCX q1, q20, q9    ; lowered from QIR line 1020
+CCX q1, q21, q20    ; lowered from QIR line 1021
+CCX q1, q20, q37    ; lowered from QIR line 1022
+CCX q9, q37, q21    ; lowered from QIR line 1023
+CCX q1, q20, q37    ; lowered from QIR line 1024
+CCX q1, q21, q11    ; lowered from QIR line 1025
+CCX q1, q20, q37    ; lowered from QIR line 1026
+CCX q9, q37, q21    ; lowered from QIR line 1027
+CCX q1, q20, q37    ; lowered from QIR line 1028
+CCX q1, q21, q20    ; lowered from QIR line 1029
+CCX q1, q21, q9    ; lowered from QIR line 1030
+CCX q1, q19, q37    ; lowered from QIR line 1031
+CCX q8, q37, q20    ; lowered from QIR line 1032
+CCX q1, q19, q37    ; lowered from QIR line 1033
+CCX q1, q20, q19    ; lowered from QIR line 1034
+CCX q1, q20, q8    ; lowered from QIR line 1035
+CCX q1, q18, q37    ; lowered from QIR line 1036
+CCX q7, q37, q19    ; lowered from QIR line 1037
+CCX q1, q18, q37    ; lowered from QIR line 1038
+CCX q1, q19, q18    ; lowered from QIR line 1039
+CCX q1, q19, q7    ; lowered from QIR line 1040
+CCX q1, q17, q37    ; lowered from QIR line 1041
+CCX q6, q37, q18    ; lowered from QIR line 1042
+CCX q1, q17, q37    ; lowered from QIR line 1043
+CCX q1, q18, q17    ; lowered from QIR line 1044
+CCX q1, q18, q6    ; lowered from QIR line 1045
+CCX q1, q10, q37    ; lowered from QIR line 1046
+CCX q5, q37, q17    ; lowered from QIR line 1047
+CCX q1, q10, q37    ; lowered from QIR line 1048
+CCX q1, q17, q10    ; lowered from QIR line 1049
+CCX q1, q17, q5    ; lowered from QIR line 1050
+CCX q0, q10, q5    ; lowered from QIR line 1051
+CCX q0, q12, q10    ; lowered from QIR line 1052
+CCX q0, q10, q37    ; lowered from QIR line 1053
+CCX q5, q37, q12    ; lowered from QIR line 1054
+CCX q0, q10, q37    ; lowered from QIR line 1055
+CCX q0, q12, q6    ; lowered from QIR line 1056
+CCX q0, q13, q12    ; lowered from QIR line 1057
+CCX q0, q12, q37    ; lowered from QIR line 1058
+CCX q6, q37, q13    ; lowered from QIR line 1059
+CCX q0, q12, q37    ; lowered from QIR line 1060
+CCX q0, q13, q7    ; lowered from QIR line 1061
+CCX q0, q14, q13    ; lowered from QIR line 1062
+CCX q0, q13, q37    ; lowered from QIR line 1063
+CCX q7, q37, q14    ; lowered from QIR line 1064
+CCX q0, q13, q37    ; lowered from QIR line 1065
+CCX q0, q14, q8    ; lowered from QIR line 1066
+CCX q0, q15, q14    ; lowered from QIR line 1067
+CCX q0, q14, q37    ; lowered from QIR line 1068
+CCX q8, q37, q15    ; lowered from QIR line 1069
+CCX q0, q14, q37    ; lowered from QIR line 1070
+CCX q0, q15, q9    ; lowered from QIR line 1071
+CCX q0, q16, q15    ; lowered from QIR line 1072
+CCX q0, q15, q37    ; lowered from QIR line 1073
+CCX q9, q37, q16    ; lowered from QIR line 1074
+CCX q0, q15, q37    ; lowered from QIR line 1075
+CCX q0, q16, q11    ; lowered from QIR line 1076
+CCX q0, q15, q37    ; lowered from QIR line 1077
+CCX q9, q37, q16    ; lowered from QIR line 1078
+CCX q0, q15, q37    ; lowered from QIR line 1079
+CCX q0, q16, q15    ; lowered from QIR line 1080
+CCX q0, q16, q9    ; lowered from QIR line 1081
+CCX q0, q14, q37    ; lowered from QIR line 1082
+CCX q8, q37, q15    ; lowered from QIR line 1083
+CCX q0, q14, q37    ; lowered from QIR line 1084
+CCX q0, q15, q14    ; lowered from QIR line 1085
+CCX q0, q15, q8    ; lowered from QIR line 1086
+CCX q0, q13, q37    ; lowered from QIR line 1087
+CCX q7, q37, q14    ; lowered from QIR line 1088
+CCX q0, q13, q37    ; lowered from QIR line 1089
+CCX q0, q14, q13    ; lowered from QIR line 1090
+CCX q0, q14, q7    ; lowered from QIR line 1091
+CCX q0, q12, q37    ; lowered from QIR line 1092
+CCX q6, q37, q13    ; lowered from QIR line 1093
+CCX q0, q12, q37    ; lowered from QIR line 1094
+CCX q0, q13, q12    ; lowered from QIR line 1095
+CCX q0, q13, q6    ; lowered from QIR line 1096
+CCX q0, q10, q37    ; lowered from QIR line 1097
+CCX q5, q37, q12    ; lowered from QIR line 1098
+CCX q0, q10, q37    ; lowered from QIR line 1099
+CCX q0, q12, q10    ; lowered from QIR line 1100
+CCX q0, q12, q5    ; lowered from QIR line 1101
+PAR {
+  H q0    ; lowered from QIR line 1102
+  H q1    ; lowered from QIR line 1103
+  H q2    ; lowered from QIR line 1104
+  H q3    ; lowered from QIR line 1105
+  H q4    ; lowered from QIR line 1106
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 1107
+  X q1    ; lowered from QIR line 1108
+  X q2    ; lowered from QIR line 1109
+  X q3    ; lowered from QIR line 1110
+  X q4    ; lowered from QIR line 1111
+}
+SYNC
+PAR {
+  CCX q0, q1, q37    ; lowered from QIR line 1112
+  CCX q2, q3, q38    ; lowered from QIR line 1113
+  H q4    ; lowered from QIR line 1114
+}
+SYNC
+CCX q38, q37, q4    ; lowered from QIR line 1115
+PAR {
+  H q4    ; lowered from QIR line 1116
+  CCX q2, q3, q38    ; lowered from QIR line 1117
+  CCX q0, q1, q37    ; lowered from QIR line 1118
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 1119
+  X q1    ; lowered from QIR line 1120
+  X q2    ; lowered from QIR line 1121
+  X q3    ; lowered from QIR line 1122
+  X q4    ; lowered from QIR line 1123
+}
+SYNC
+PAR {
+  H q0    ; lowered from QIR line 1124
+  H q1    ; lowered from QIR line 1125
+  H q2    ; lowered from QIR line 1126
+  H q3    ; lowered from QIR line 1127
+  H q4    ; lowered from QIR line 1128
+}
+SYNC
+CCX q0, q12, q5    ; lowered from QIR line 1129
+CCX q0, q12, q10    ; lowered from QIR line 1130
+CCX q0, q10, q37    ; lowered from QIR line 1131
+CCX q5, q37, q12    ; lowered from QIR line 1132
+CCX q0, q10, q37    ; lowered from QIR line 1133
+CCX q0, q13, q6    ; lowered from QIR line 1134
+CCX q0, q13, q12    ; lowered from QIR line 1135
+CCX q0, q12, q37    ; lowered from QIR line 1136
+CCX q6, q37, q13    ; lowered from QIR line 1137
+CCX q0, q12, q37    ; lowered from QIR line 1138
+CCX q0, q14, q7    ; lowered from QIR line 1139
+CCX q0, q14, q13    ; lowered from QIR line 1140
+CCX q0, q13, q37    ; lowered from QIR line 1141
+CCX q7, q37, q14    ; lowered from QIR line 1142
+CCX q0, q13, q37    ; lowered from QIR line 1143
+CCX q0, q15, q8    ; lowered from QIR line 1144
+CCX q0, q15, q14    ; lowered from QIR line 1145
+CCX q0, q14, q37    ; lowered from QIR line 1146
+CCX q8, q37, q15    ; lowered from QIR line 1147
+CCX q0, q14, q37    ; lowered from QIR line 1148
+CCX q0, q16, q9    ; lowered from QIR line 1149
+CCX q0, q16, q15    ; lowered from QIR line 1150
+CCX q0, q15, q37    ; lowered from QIR line 1151
+CCX q9, q37, q16    ; lowered from QIR line 1152
+CCX q0, q15, q37    ; lowered from QIR line 1153
+CCX q0, q16, q11    ; lowered from QIR line 1154
+CCX q0, q15, q37    ; lowered from QIR line 1155
+CCX q9, q37, q16    ; lowered from QIR line 1156
+CCX q0, q15, q37    ; lowered from QIR line 1157
+CCX q0, q16, q15    ; lowered from QIR line 1158
+CCX q0, q15, q9    ; lowered from QIR line 1159
+CCX q0, q14, q37    ; lowered from QIR line 1160
+CCX q8, q37, q15    ; lowered from QIR line 1161
+CCX q0, q14, q37    ; lowered from QIR line 1162
+CCX q0, q15, q14    ; lowered from QIR line 1163
+CCX q0, q14, q8    ; lowered from QIR line 1164
+CCX q0, q13, q37    ; lowered from QIR line 1165
+CCX q7, q37, q14    ; lowered from QIR line 1166
+CCX q0, q13, q37    ; lowered from QIR line 1167
+CCX q0, q14, q13    ; lowered from QIR line 1168
+CCX q0, q13, q7    ; lowered from QIR line 1169
+CCX q0, q12, q37    ; lowered from QIR line 1170
+CCX q6, q37, q13    ; lowered from QIR line 1171
+CCX q0, q12, q37    ; lowered from QIR line 1172
+CCX q0, q13, q12    ; lowered from QIR line 1173
+CCX q0, q12, q6    ; lowered from QIR line 1174
+CCX q0, q10, q37    ; lowered from QIR line 1175
+CCX q5, q37, q12    ; lowered from QIR line 1176
+CCX q0, q10, q37    ; lowered from QIR line 1177
+CCX q0, q12, q10    ; lowered from QIR line 1178
+CCX q0, q10, q5    ; lowered from QIR line 1179
+CCX q1, q17, q5    ; lowered from QIR line 1180
+CCX q1, q17, q10    ; lowered from QIR line 1181
+CCX q1, q10, q37    ; lowered from QIR line 1182
+CCX q5, q37, q17    ; lowered from QIR line 1183
+CCX q1, q10, q37    ; lowered from QIR line 1184
+CCX q1, q18, q6    ; lowered from QIR line 1185
+CCX q1, q18, q17    ; lowered from QIR line 1186
+CCX q1, q17, q37    ; lowered from QIR line 1187
+CCX q6, q37, q18    ; lowered from QIR line 1188
+CCX q1, q17, q37    ; lowered from QIR line 1189
+CCX q1, q19, q7    ; lowered from QIR line 1190
+CCX q1, q19, q18    ; lowered from QIR line 1191
+CCX q1, q18, q37    ; lowered from QIR line 1192
+CCX q7, q37, q19    ; lowered from QIR line 1193
+CCX q1, q18, q37    ; lowered from QIR line 1194
+CCX q1, q20, q8    ; lowered from QIR line 1195
+CCX q1, q20, q19    ; lowered from QIR line 1196
+CCX q1, q19, q37    ; lowered from QIR line 1197
+CCX q8, q37, q20    ; lowered from QIR line 1198
+CCX q1, q19, q37    ; lowered from QIR line 1199
+CCX q1, q21, q9    ; lowered from QIR line 1200
+CCX q1, q21, q20    ; lowered from QIR line 1201
+CCX q1, q20, q37    ; lowered from QIR line 1202
+CCX q9, q37, q21    ; lowered from QIR line 1203
+CCX q1, q20, q37    ; lowered from QIR line 1204
+CCX q1, q21, q11    ; lowered from QIR line 1205
+CCX q1, q20, q37    ; lowered from QIR line 1206
+CCX q9, q37, q21    ; lowered from QIR line 1207
+CCX q1, q20, q37    ; lowered from QIR line 1208
+CCX q1, q21, q20    ; lowered from QIR line 1209
+CCX q1, q20, q9    ; lowered from QIR line 1210
+CCX q1, q19, q37    ; lowered from QIR line 1211
+CCX q8, q37, q20    ; lowered from QIR line 1212
+CCX q1, q19, q37    ; lowered from QIR line 1213
+CCX q1, q20, q19    ; lowered from QIR line 1214
+CCX q1, q19, q8    ; lowered from QIR line 1215
+CCX q1, q18, q37    ; lowered from QIR line 1216
+CCX q7, q37, q19    ; lowered from QIR line 1217
+CCX q1, q18, q37    ; lowered from QIR line 1218
+CCX q1, q19, q18    ; lowered from QIR line 1219
+CCX q1, q18, q7    ; lowered from QIR line 1220
+CCX q1, q17, q37    ; lowered from QIR line 1221
+CCX q6, q37, q18    ; lowered from QIR line 1222
+CCX q1, q17, q37    ; lowered from QIR line 1223
+CCX q1, q18, q17    ; lowered from QIR line 1224
+CCX q1, q17, q6    ; lowered from QIR line 1225
+CCX q1, q10, q37    ; lowered from QIR line 1226
+CCX q5, q37, q17    ; lowered from QIR line 1227
+CCX q1, q10, q37    ; lowered from QIR line 1228
+CCX q1, q17, q10    ; lowered from QIR line 1229
+CCX q1, q10, q5    ; lowered from QIR line 1230
+CCX q2, q22, q5    ; lowered from QIR line 1231
+CCX q2, q22, q10    ; lowered from QIR line 1232
+CCX q2, q10, q37    ; lowered from QIR line 1233
+CCX q5, q37, q22    ; lowered from QIR line 1234
+CCX q2, q10, q37    ; lowered from QIR line 1235
+CCX q2, q23, q6    ; lowered from QIR line 1236
+CCX q2, q23, q22    ; lowered from QIR line 1237
+CCX q2, q22, q37    ; lowered from QIR line 1238
+CCX q6, q37, q23    ; lowered from QIR line 1239
+CCX q2, q22, q37    ; lowered from QIR line 1240
+CCX q2, q24, q7    ; lowered from QIR line 1241
+CCX q2, q24, q23    ; lowered from QIR line 1242
+CCX q2, q23, q37    ; lowered from QIR line 1243
+CCX q7, q37, q24    ; lowered from QIR line 1244
+CCX q2, q23, q37    ; lowered from QIR line 1245
+CCX q2, q25, q8    ; lowered from QIR line 1246
+CCX q2, q25, q24    ; lowered from QIR line 1247
+CCX q2, q24, q37    ; lowered from QIR line 1248
+CCX q8, q37, q25    ; lowered from QIR line 1249
+CCX q2, q24, q37    ; lowered from QIR line 1250
+CCX q2, q26, q9    ; lowered from QIR line 1251
+CCX q2, q26, q25    ; lowered from QIR line 1252
+CCX q2, q25, q37    ; lowered from QIR line 1253
+CCX q9, q37, q26    ; lowered from QIR line 1254
+CCX q2, q25, q37    ; lowered from QIR line 1255
+CCX q2, q26, q11    ; lowered from QIR line 1256
+CCX q2, q25, q37    ; lowered from QIR line 1257
+CCX q9, q37, q26    ; lowered from QIR line 1258
+CCX q2, q25, q37    ; lowered from QIR line 1259
+CCX q2, q26, q25    ; lowered from QIR line 1260
+CCX q2, q25, q9    ; lowered from QIR line 1261
+CCX q2, q24, q37    ; lowered from QIR line 1262
+CCX q8, q37, q25    ; lowered from QIR line 1263
+CCX q2, q24, q37    ; lowered from QIR line 1264
+CCX q2, q25, q24    ; lowered from QIR line 1265
+CCX q2, q24, q8    ; lowered from QIR line 1266
+CCX q2, q23, q37    ; lowered from QIR line 1267
+CCX q7, q37, q24    ; lowered from QIR line 1268
+CCX q2, q23, q37    ; lowered from QIR line 1269
+CCX q2, q24, q23    ; lowered from QIR line 1270
+CCX q2, q23, q7    ; lowered from QIR line 1271
+CCX q2, q22, q37    ; lowered from QIR line 1272
+CCX q6, q37, q23    ; lowered from QIR line 1273
+CCX q2, q22, q37    ; lowered from QIR line 1274
+CCX q2, q23, q22    ; lowered from QIR line 1275
+CCX q2, q22, q6    ; lowered from QIR line 1276
+CCX q2, q10, q37    ; lowered from QIR line 1277
+CCX q5, q37, q22    ; lowered from QIR line 1278
+CCX q2, q10, q37    ; lowered from QIR line 1279
+CCX q2, q22, q10    ; lowered from QIR line 1280
+CCX q2, q10, q5    ; lowered from QIR line 1281
+CCX q3, q27, q5    ; lowered from QIR line 1282
+CCX q3, q27, q10    ; lowered from QIR line 1283
+CCX q3, q10, q37    ; lowered from QIR line 1284
+CCX q5, q37, q27    ; lowered from QIR line 1285
+CCX q3, q10, q37    ; lowered from QIR line 1286
+CCX q3, q28, q6    ; lowered from QIR line 1287
+CCX q3, q28, q27    ; lowered from QIR line 1288
+CCX q3, q27, q37    ; lowered from QIR line 1289
+CCX q6, q37, q28    ; lowered from QIR line 1290
+CCX q3, q27, q37    ; lowered from QIR line 1291
+CCX q3, q29, q7    ; lowered from QIR line 1292
+CCX q3, q29, q28    ; lowered from QIR line 1293
+CCX q3, q28, q37    ; lowered from QIR line 1294
+CCX q7, q37, q29    ; lowered from QIR line 1295
+CCX q3, q28, q37    ; lowered from QIR line 1296
+CCX q3, q30, q8    ; lowered from QIR line 1297
+CCX q3, q30, q29    ; lowered from QIR line 1298
+CCX q3, q29, q37    ; lowered from QIR line 1299
+CCX q8, q37, q30    ; lowered from QIR line 1300
+CCX q3, q29, q37    ; lowered from QIR line 1301
+CCX q3, q31, q9    ; lowered from QIR line 1302
+CCX q3, q31, q30    ; lowered from QIR line 1303
+CCX q3, q30, q37    ; lowered from QIR line 1304
+CCX q9, q37, q31    ; lowered from QIR line 1305
+CCX q3, q30, q37    ; lowered from QIR line 1306
+CCX q3, q31, q11    ; lowered from QIR line 1307
+CCX q3, q30, q37    ; lowered from QIR line 1308
+CCX q9, q37, q31    ; lowered from QIR line 1309
+CCX q3, q30, q37    ; lowered from QIR line 1310
+CCX q3, q31, q30    ; lowered from QIR line 1311
+CCX q3, q30, q9    ; lowered from QIR line 1312
+CCX q3, q29, q37    ; lowered from QIR line 1313
+CCX q8, q37, q30    ; lowered from QIR line 1314
+CCX q3, q29, q37    ; lowered from QIR line 1315
+CCX q3, q30, q29    ; lowered from QIR line 1316
+CCX q3, q29, q8    ; lowered from QIR line 1317
+CCX q3, q28, q37    ; lowered from QIR line 1318
+CCX q7, q37, q29    ; lowered from QIR line 1319
+CCX q3, q28, q37    ; lowered from QIR line 1320
+CCX q3, q29, q28    ; lowered from QIR line 1321
+CCX q3, q28, q7    ; lowered from QIR line 1322
+CCX q3, q27, q37    ; lowered from QIR line 1323
+CCX q6, q37, q28    ; lowered from QIR line 1324
+CCX q3, q27, q37    ; lowered from QIR line 1325
+CCX q3, q28, q27    ; lowered from QIR line 1326
+CCX q3, q27, q6    ; lowered from QIR line 1327
+CCX q3, q10, q37    ; lowered from QIR line 1328
+CCX q5, q37, q27    ; lowered from QIR line 1329
+CCX q3, q10, q37    ; lowered from QIR line 1330
+CCX q3, q27, q10    ; lowered from QIR line 1331
+CCX q3, q10, q5    ; lowered from QIR line 1332
+CCX q4, q32, q5    ; lowered from QIR line 1333
+CCX q4, q32, q10    ; lowered from QIR line 1334
+CCX q4, q10, q37    ; lowered from QIR line 1335
+CCX q5, q37, q32    ; lowered from QIR line 1336
+CCX q4, q10, q37    ; lowered from QIR line 1337
+CCX q4, q33, q6    ; lowered from QIR line 1338
+CCX q4, q33, q32    ; lowered from QIR line 1339
+CCX q4, q32, q37    ; lowered from QIR line 1340
+CCX q6, q37, q33    ; lowered from QIR line 1341
+CCX q4, q32, q37    ; lowered from QIR line 1342
+CCX q4, q34, q7    ; lowered from QIR line 1343
+CCX q4, q34, q33    ; lowered from QIR line 1344
+CCX q4, q33, q37    ; lowered from QIR line 1345
+CCX q7, q37, q34    ; lowered from QIR line 1346
+CCX q4, q33, q37    ; lowered from QIR line 1347
+CCX q4, q35, q8    ; lowered from QIR line 1348
+CCX q4, q35, q34    ; lowered from QIR line 1349
+CCX q4, q34, q37    ; lowered from QIR line 1350
+CCX q8, q37, q35    ; lowered from QIR line 1351
+CCX q4, q34, q37    ; lowered from QIR line 1352
+CCX q4, q36, q9    ; lowered from QIR line 1353
+CCX q4, q36, q35    ; lowered from QIR line 1354
+CCX q4, q35, q37    ; lowered from QIR line 1355
+CCX q9, q37, q36    ; lowered from QIR line 1356
+CCX q4, q35, q37    ; lowered from QIR line 1357
+CCX q4, q36, q11    ; lowered from QIR line 1358
+CCX q4, q35, q37    ; lowered from QIR line 1359
+CCX q9, q37, q36    ; lowered from QIR line 1360
+CCX q4, q35, q37    ; lowered from QIR line 1361
+CCX q4, q36, q35    ; lowered from QIR line 1362
+CCX q4, q35, q9    ; lowered from QIR line 1363
+CCX q4, q34, q37    ; lowered from QIR line 1364
+CCX q8, q37, q35    ; lowered from QIR line 1365
+CCX q4, q34, q37    ; lowered from QIR line 1366
+CCX q4, q35, q34    ; lowered from QIR line 1367
+CCX q4, q34, q8    ; lowered from QIR line 1368
+CCX q4, q33, q37    ; lowered from QIR line 1369
+CCX q7, q37, q34    ; lowered from QIR line 1370
+CCX q4, q33, q37    ; lowered from QIR line 1371
+CCX q4, q34, q33    ; lowered from QIR line 1372
+CCX q4, q33, q7    ; lowered from QIR line 1373
+CCX q4, q32, q37    ; lowered from QIR line 1374
+CCX q6, q37, q33    ; lowered from QIR line 1375
+CCX q4, q32, q37    ; lowered from QIR line 1376
+CCX q4, q33, q32    ; lowered from QIR line 1377
+CCX q4, q32, q6    ; lowered from QIR line 1378
+CCX q4, q10, q37    ; lowered from QIR line 1379
+CCX q5, q37, q32    ; lowered from QIR line 1380
+CCX q4, q10, q37    ; lowered from QIR line 1381
+CCX q4, q32, q10    ; lowered from QIR line 1382
+CCX q4, q10, q5    ; lowered from QIR line 1383
+PAR {
+  X q5    ; lowered from QIR line 1384
+  X q6    ; lowered from QIR line 1385
+  X q7    ; lowered from QIR line 1386
+  X q9    ; lowered from QIR line 1387
+}
+SYNC
+PAR {
+  CCX q5, q6, q37    ; lowered from QIR line 1388
+  CCX q7, q8, q38    ; lowered from QIR line 1389
+  H q9    ; lowered from QIR line 1390
+}
+SYNC
+CCX q38, q37, q9    ; lowered from QIR line 1391
+PAR {
+  H q9    ; lowered from QIR line 1392
+  CCX q7, q8, q38    ; lowered from QIR line 1393
+  CCX q5, q6, q37    ; lowered from QIR line 1394
+}
+SYNC
+PAR {
+  X q5    ; lowered from QIR line 1395
+  X q6    ; lowered from QIR line 1396
+  X q7    ; lowered from QIR line 1397
+  X q9    ; lowered from QIR line 1398
+}
+SYNC
+CCX q4, q10, q5    ; lowered from QIR line 1399
+CCX q4, q32, q10    ; lowered from QIR line 1400
+CCX q4, q10, q37    ; lowered from QIR line 1401
+CCX q5, q37, q32    ; lowered from QIR line 1402
+CCX q4, q10, q37    ; lowered from QIR line 1403
+CCX q4, q32, q6    ; lowered from QIR line 1404
+CCX q4, q33, q32    ; lowered from QIR line 1405
+CCX q4, q32, q37    ; lowered from QIR line 1406
+CCX q6, q37, q33    ; lowered from QIR line 1407
+CCX q4, q32, q37    ; lowered from QIR line 1408
+CCX q4, q33, q7    ; lowered from QIR line 1409
+CCX q4, q34, q33    ; lowered from QIR line 1410
+CCX q4, q33, q37    ; lowered from QIR line 1411
+CCX q7, q37, q34    ; lowered from QIR line 1412
+CCX q4, q33, q37    ; lowered from QIR line 1413
+CCX q4, q34, q8    ; lowered from QIR line 1414
+CCX q4, q35, q34    ; lowered from QIR line 1415
+CCX q4, q34, q37    ; lowered from QIR line 1416
+CCX q8, q37, q35    ; lowered from QIR line 1417
+CCX q4, q34, q37    ; lowered from QIR line 1418
+CCX q4, q35, q9    ; lowered from QIR line 1419
+CCX q4, q36, q35    ; lowered from QIR line 1420
+CCX q4, q35, q37    ; lowered from QIR line 1421
+CCX q9, q37, q36    ; lowered from QIR line 1422
+CCX q4, q35, q37    ; lowered from QIR line 1423
+CCX q4, q36, q11    ; lowered from QIR line 1424
+CCX q4, q35, q37    ; lowered from QIR line 1425
+CCX q9, q37, q36    ; lowered from QIR line 1426
+CCX q4, q35, q37    ; lowered from QIR line 1427
+CCX q4, q36, q35    ; lowered from QIR line 1428
+CCX q4, q36, q9    ; lowered from QIR line 1429
+CCX q4, q34, q37    ; lowered from QIR line 1430
+CCX q8, q37, q35    ; lowered from QIR line 1431
+CCX q4, q34, q37    ; lowered from QIR line 1432
+CCX q4, q35, q34    ; lowered from QIR line 1433
+CCX q4, q35, q8    ; lowered from QIR line 1434
+CCX q4, q33, q37    ; lowered from QIR line 1435
+CCX q7, q37, q34    ; lowered from QIR line 1436
+CCX q4, q33, q37    ; lowered from QIR line 1437
+CCX q4, q34, q33    ; lowered from QIR line 1438
+CCX q4, q34, q7    ; lowered from QIR line 1439
+CCX q4, q32, q37    ; lowered from QIR line 1440
+CCX q6, q37, q33    ; lowered from QIR line 1441
+CCX q4, q32, q37    ; lowered from QIR line 1442
+CCX q4, q33, q32    ; lowered from QIR line 1443
+CCX q4, q33, q6    ; lowered from QIR line 1444
+CCX q4, q10, q37    ; lowered from QIR line 1445
+CCX q5, q37, q32    ; lowered from QIR line 1446
+CCX q4, q10, q37    ; lowered from QIR line 1447
+CCX q4, q32, q10    ; lowered from QIR line 1448
+CCX q4, q32, q5    ; lowered from QIR line 1449
+CCX q3, q10, q5    ; lowered from QIR line 1450
+CCX q3, q27, q10    ; lowered from QIR line 1451
+CCX q3, q10, q37    ; lowered from QIR line 1452
+CCX q5, q37, q27    ; lowered from QIR line 1453
+CCX q3, q10, q37    ; lowered from QIR line 1454
+CCX q3, q27, q6    ; lowered from QIR line 1455
+CCX q3, q28, q27    ; lowered from QIR line 1456
+CCX q3, q27, q37    ; lowered from QIR line 1457
+CCX q6, q37, q28    ; lowered from QIR line 1458
+CCX q3, q27, q37    ; lowered from QIR line 1459
+CCX q3, q28, q7    ; lowered from QIR line 1460
+CCX q3, q29, q28    ; lowered from QIR line 1461
+CCX q3, q28, q37    ; lowered from QIR line 1462
+CCX q7, q37, q29    ; lowered from QIR line 1463
+CCX q3, q28, q37    ; lowered from QIR line 1464
+CCX q3, q29, q8    ; lowered from QIR line 1465
+CCX q3, q30, q29    ; lowered from QIR line 1466
+CCX q3, q29, q37    ; lowered from QIR line 1467
+CCX q8, q37, q30    ; lowered from QIR line 1468
+CCX q3, q29, q37    ; lowered from QIR line 1469
+CCX q3, q30, q9    ; lowered from QIR line 1470
+CCX q3, q31, q30    ; lowered from QIR line 1471
+CCX q3, q30, q37    ; lowered from QIR line 1472
+CCX q9, q37, q31    ; lowered from QIR line 1473
+CCX q3, q30, q37    ; lowered from QIR line 1474
+CCX q3, q31, q11    ; lowered from QIR line 1475
+CCX q3, q30, q37    ; lowered from QIR line 1476
+CCX q9, q37, q31    ; lowered from QIR line 1477
+CCX q3, q30, q37    ; lowered from QIR line 1478
+CCX q3, q31, q30    ; lowered from QIR line 1479
+CCX q3, q31, q9    ; lowered from QIR line 1480
+CCX q3, q29, q37    ; lowered from QIR line 1481
+CCX q8, q37, q30    ; lowered from QIR line 1482
+CCX q3, q29, q37    ; lowered from QIR line 1483
+CCX q3, q30, q29    ; lowered from QIR line 1484
+CCX q3, q30, q8    ; lowered from QIR line 1485
+CCX q3, q28, q37    ; lowered from QIR line 1486
+CCX q7, q37, q29    ; lowered from QIR line 1487
+CCX q3, q28, q37    ; lowered from QIR line 1488
+CCX q3, q29, q28    ; lowered from QIR line 1489
+CCX q3, q29, q7    ; lowered from QIR line 1490
+CCX q3, q27, q37    ; lowered from QIR line 1491
+CCX q6, q37, q28    ; lowered from QIR line 1492
+CCX q3, q27, q37    ; lowered from QIR line 1493
+CCX q3, q28, q27    ; lowered from QIR line 1494
+CCX q3, q28, q6    ; lowered from QIR line 1495
+CCX q3, q10, q37    ; lowered from QIR line 1496
+CCX q5, q37, q27    ; lowered from QIR line 1497
+CCX q3, q10, q37    ; lowered from QIR line 1498
+CCX q3, q27, q10    ; lowered from QIR line 1499
+CCX q3, q27, q5    ; lowered from QIR line 1500
+CCX q2, q10, q5    ; lowered from QIR line 1501
+CCX q2, q22, q10    ; lowered from QIR line 1502
+CCX q2, q10, q37    ; lowered from QIR line 1503
+CCX q5, q37, q22    ; lowered from QIR line 1504
+CCX q2, q10, q37    ; lowered from QIR line 1505
+CCX q2, q22, q6    ; lowered from QIR line 1506
+CCX q2, q23, q22    ; lowered from QIR line 1507
+CCX q2, q22, q37    ; lowered from QIR line 1508
+CCX q6, q37, q23    ; lowered from QIR line 1509
+CCX q2, q22, q37    ; lowered from QIR line 1510
+CCX q2, q23, q7    ; lowered from QIR line 1511
+CCX q2, q24, q23    ; lowered from QIR line 1512
+CCX q2, q23, q37    ; lowered from QIR line 1513
+CCX q7, q37, q24    ; lowered from QIR line 1514
+CCX q2, q23, q37    ; lowered from QIR line 1515
+CCX q2, q24, q8    ; lowered from QIR line 1516
+CCX q2, q25, q24    ; lowered from QIR line 1517
+CCX q2, q24, q37    ; lowered from QIR line 1518
+CCX q8, q37, q25    ; lowered from QIR line 1519
+CCX q2, q24, q37    ; lowered from QIR line 1520
+CCX q2, q25, q9    ; lowered from QIR line 1521
+CCX q2, q26, q25    ; lowered from QIR line 1522
+CCX q2, q25, q37    ; lowered from QIR line 1523
+CCX q9, q37, q26    ; lowered from QIR line 1524
+CCX q2, q25, q37    ; lowered from QIR line 1525
+CCX q2, q26, q11    ; lowered from QIR line 1526
+CCX q2, q25, q37    ; lowered from QIR line 1527
+CCX q9, q37, q26    ; lowered from QIR line 1528
+CCX q2, q25, q37    ; lowered from QIR line 1529
+CCX q2, q26, q25    ; lowered from QIR line 1530
+CCX q2, q26, q9    ; lowered from QIR line 1531
+CCX q2, q24, q37    ; lowered from QIR line 1532
+CCX q8, q37, q25    ; lowered from QIR line 1533
+CCX q2, q24, q37    ; lowered from QIR line 1534
+CCX q2, q25, q24    ; lowered from QIR line 1535
+CCX q2, q25, q8    ; lowered from QIR line 1536
+CCX q2, q23, q37    ; lowered from QIR line 1537
+CCX q7, q37, q24    ; lowered from QIR line 1538
+CCX q2, q23, q37    ; lowered from QIR line 1539
+CCX q2, q24, q23    ; lowered from QIR line 1540
+CCX q2, q24, q7    ; lowered from QIR line 1541
+CCX q2, q22, q37    ; lowered from QIR line 1542
+CCX q6, q37, q23    ; lowered from QIR line 1543
+CCX q2, q22, q37    ; lowered from QIR line 1544
+CCX q2, q23, q22    ; lowered from QIR line 1545
+CCX q2, q23, q6    ; lowered from QIR line 1546
+CCX q2, q10, q37    ; lowered from QIR line 1547
+CCX q5, q37, q22    ; lowered from QIR line 1548
+CCX q2, q10, q37    ; lowered from QIR line 1549
+CCX q2, q22, q10    ; lowered from QIR line 1550
+CCX q2, q22, q5    ; lowered from QIR line 1551
+CCX q1, q10, q5    ; lowered from QIR line 1552
+CCX q1, q17, q10    ; lowered from QIR line 1553
+CCX q1, q10, q37    ; lowered from QIR line 1554
+CCX q5, q37, q17    ; lowered from QIR line 1555
+CCX q1, q10, q37    ; lowered from QIR line 1556
+CCX q1, q17, q6    ; lowered from QIR line 1557
+CCX q1, q18, q17    ; lowered from QIR line 1558
+CCX q1, q17, q37    ; lowered from QIR line 1559
+CCX q6, q37, q18    ; lowered from QIR line 1560
+CCX q1, q17, q37    ; lowered from QIR line 1561
+CCX q1, q18, q7    ; lowered from QIR line 1562
+CCX q1, q19, q18    ; lowered from QIR line 1563
+CCX q1, q18, q37    ; lowered from QIR line 1564
+CCX q7, q37, q19    ; lowered from QIR line 1565
+CCX q1, q18, q37    ; lowered from QIR line 1566
+CCX q1, q19, q8    ; lowered from QIR line 1567
+CCX q1, q20, q19    ; lowered from QIR line 1568
+CCX q1, q19, q37    ; lowered from QIR line 1569
+CCX q8, q37, q20    ; lowered from QIR line 1570
+CCX q1, q19, q37    ; lowered from QIR line 1571
+CCX q1, q20, q9    ; lowered from QIR line 1572
+CCX q1, q21, q20    ; lowered from QIR line 1573
+CCX q1, q20, q37    ; lowered from QIR line 1574
+CCX q9, q37, q21    ; lowered from QIR line 1575
+CCX q1, q20, q37    ; lowered from QIR line 1576
+CCX q1, q21, q11    ; lowered from QIR line 1577
+CCX q1, q20, q37    ; lowered from QIR line 1578
+CCX q9, q37, q21    ; lowered from QIR line 1579
+CCX q1, q20, q37    ; lowered from QIR line 1580
+CCX q1, q21, q20    ; lowered from QIR line 1581
+CCX q1, q21, q9    ; lowered from QIR line 1582
+CCX q1, q19, q37    ; lowered from QIR line 1583
+CCX q8, q37, q20    ; lowered from QIR line 1584
+CCX q1, q19, q37    ; lowered from QIR line 1585
+CCX q1, q20, q19    ; lowered from QIR line 1586
+CCX q1, q20, q8    ; lowered from QIR line 1587
+CCX q1, q18, q37    ; lowered from QIR line 1588
+CCX q7, q37, q19    ; lowered from QIR line 1589
+CCX q1, q18, q37    ; lowered from QIR line 1590
+CCX q1, q19, q18    ; lowered from QIR line 1591
+CCX q1, q19, q7    ; lowered from QIR line 1592
+CCX q1, q17, q37    ; lowered from QIR line 1593
+CCX q6, q37, q18    ; lowered from QIR line 1594
+CCX q1, q17, q37    ; lowered from QIR line 1595
+CCX q1, q18, q17    ; lowered from QIR line 1596
+CCX q1, q18, q6    ; lowered from QIR line 1597
+CCX q1, q10, q37    ; lowered from QIR line 1598
+CCX q5, q37, q17    ; lowered from QIR line 1599
+CCX q1, q10, q37    ; lowered from QIR line 1600
+CCX q1, q17, q10    ; lowered from QIR line 1601
+CCX q1, q17, q5    ; lowered from QIR line 1602
+CCX q0, q10, q5    ; lowered from QIR line 1603
+CCX q0, q12, q10    ; lowered from QIR line 1604
+CCX q0, q10, q37    ; lowered from QIR line 1605
+CCX q5, q37, q12    ; lowered from QIR line 1606
+CCX q0, q10, q37    ; lowered from QIR line 1607
+CCX q0, q12, q6    ; lowered from QIR line 1608
+CCX q0, q13, q12    ; lowered from QIR line 1609
+CCX q0, q12, q37    ; lowered from QIR line 1610
+CCX q6, q37, q13    ; lowered from QIR line 1611
+CCX q0, q12, q37    ; lowered from QIR line 1612
+CCX q0, q13, q7    ; lowered from QIR line 1613
+CCX q0, q14, q13    ; lowered from QIR line 1614
+CCX q0, q13, q37    ; lowered from QIR line 1615
+CCX q7, q37, q14    ; lowered from QIR line 1616
+CCX q0, q13, q37    ; lowered from QIR line 1617
+CCX q0, q14, q8    ; lowered from QIR line 1618
+CCX q0, q15, q14    ; lowered from QIR line 1619
+CCX q0, q14, q37    ; lowered from QIR line 1620
+CCX q8, q37, q15    ; lowered from QIR line 1621
+CCX q0, q14, q37    ; lowered from QIR line 1622
+CCX q0, q15, q9    ; lowered from QIR line 1623
+CCX q0, q16, q15    ; lowered from QIR line 1624
+CCX q0, q15, q37    ; lowered from QIR line 1625
+CCX q9, q37, q16    ; lowered from QIR line 1626
+CCX q0, q15, q37    ; lowered from QIR line 1627
+CCX q0, q16, q11    ; lowered from QIR line 1628
+CCX q0, q15, q37    ; lowered from QIR line 1629
+CCX q9, q37, q16    ; lowered from QIR line 1630
+CCX q0, q15, q37    ; lowered from QIR line 1631
+CCX q0, q16, q15    ; lowered from QIR line 1632
+CCX q0, q16, q9    ; lowered from QIR line 1633
+CCX q0, q14, q37    ; lowered from QIR line 1634
+CCX q8, q37, q15    ; lowered from QIR line 1635
+CCX q0, q14, q37    ; lowered from QIR line 1636
+CCX q0, q15, q14    ; lowered from QIR line 1637
+CCX q0, q15, q8    ; lowered from QIR line 1638
+CCX q0, q13, q37    ; lowered from QIR line 1639
+CCX q7, q37, q14    ; lowered from QIR line 1640
+CCX q0, q13, q37    ; lowered from QIR line 1641
+CCX q0, q14, q13    ; lowered from QIR line 1642
+CCX q0, q14, q7    ; lowered from QIR line 1643
+CCX q0, q12, q37    ; lowered from QIR line 1644
+CCX q6, q37, q13    ; lowered from QIR line 1645
+CCX q0, q12, q37    ; lowered from QIR line 1646
+CCX q0, q13, q12    ; lowered from QIR line 1647
+CCX q0, q13, q6    ; lowered from QIR line 1648
+CCX q0, q10, q37    ; lowered from QIR line 1649
+CCX q5, q37, q12    ; lowered from QIR line 1650
+CCX q0, q10, q37    ; lowered from QIR line 1651
+CCX q0, q12, q10    ; lowered from QIR line 1652
+CCX q0, q12, q5    ; lowered from QIR line 1653
+PAR {
+  H q0    ; lowered from QIR line 1654
+  H q1    ; lowered from QIR line 1655
+  H q2    ; lowered from QIR line 1656
+  H q3    ; lowered from QIR line 1657
+  H q4    ; lowered from QIR line 1658
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 1659
+  X q1    ; lowered from QIR line 1660
+  X q2    ; lowered from QIR line 1661
+  X q3    ; lowered from QIR line 1662
+  X q4    ; lowered from QIR line 1663
+}
+SYNC
+PAR {
+  CCX q0, q1, q37    ; lowered from QIR line 1664
+  CCX q2, q3, q38    ; lowered from QIR line 1665
+  H q4    ; lowered from QIR line 1666
+}
+SYNC
+CCX q38, q37, q4    ; lowered from QIR line 1667
+PAR {
+  H q4    ; lowered from QIR line 1668
+  CCX q2, q3, q38    ; lowered from QIR line 1669
+  CCX q0, q1, q37    ; lowered from QIR line 1670
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 1671
+  X q1    ; lowered from QIR line 1672
+  X q2    ; lowered from QIR line 1673
+  X q3    ; lowered from QIR line 1674
+  X q4    ; lowered from QIR line 1675
+}
+SYNC
+PAR {
+  H q0    ; lowered from QIR line 1676
+  H q1    ; lowered from QIR line 1677
+  H q2    ; lowered from QIR line 1678
+  H q3    ; lowered from QIR line 1679
+  H q4    ; lowered from QIR line 1680
+}
+SYNC
+CCX q0, q12, q5    ; lowered from QIR line 1681
+CCX q0, q12, q10    ; lowered from QIR line 1682
+CCX q0, q10, q37    ; lowered from QIR line 1683
+CCX q5, q37, q12    ; lowered from QIR line 1684
+CCX q0, q10, q37    ; lowered from QIR line 1685
+CCX q0, q13, q6    ; lowered from QIR line 1686
+CCX q0, q13, q12    ; lowered from QIR line 1687
+CCX q0, q12, q37    ; lowered from QIR line 1688
+CCX q6, q37, q13    ; lowered from QIR line 1689
+CCX q0, q12, q37    ; lowered from QIR line 1690
+CCX q0, q14, q7    ; lowered from QIR line 1691
+CCX q0, q14, q13    ; lowered from QIR line 1692
+CCX q0, q13, q37    ; lowered from QIR line 1693
+CCX q7, q37, q14    ; lowered from QIR line 1694
+CCX q0, q13, q37    ; lowered from QIR line 1695
+CCX q0, q15, q8    ; lowered from QIR line 1696
+CCX q0, q15, q14    ; lowered from QIR line 1697
+CCX q0, q14, q37    ; lowered from QIR line 1698
+CCX q8, q37, q15    ; lowered from QIR line 1699
+CCX q0, q14, q37    ; lowered from QIR line 1700
+CCX q0, q16, q9    ; lowered from QIR line 1701
+CCX q0, q16, q15    ; lowered from QIR line 1702
+CCX q0, q15, q37    ; lowered from QIR line 1703
+CCX q9, q37, q16    ; lowered from QIR line 1704
+CCX q0, q15, q37    ; lowered from QIR line 1705
+CCX q0, q16, q11    ; lowered from QIR line 1706
+CCX q0, q15, q37    ; lowered from QIR line 1707
+CCX q9, q37, q16    ; lowered from QIR line 1708
+CCX q0, q15, q37    ; lowered from QIR line 1709
+CCX q0, q16, q15    ; lowered from QIR line 1710
+CCX q0, q15, q9    ; lowered from QIR line 1711
+CCX q0, q14, q37    ; lowered from QIR line 1712
+CCX q8, q37, q15    ; lowered from QIR line 1713
+CCX q0, q14, q37    ; lowered from QIR line 1714
+CCX q0, q15, q14    ; lowered from QIR line 1715
+CCX q0, q14, q8    ; lowered from QIR line 1716
+CCX q0, q13, q37    ; lowered from QIR line 1717
+CCX q7, q37, q14    ; lowered from QIR line 1718
+CCX q0, q13, q37    ; lowered from QIR line 1719
+CCX q0, q14, q13    ; lowered from QIR line 1720
+CCX q0, q13, q7    ; lowered from QIR line 1721
+CCX q0, q12, q37    ; lowered from QIR line 1722
+CCX q6, q37, q13    ; lowered from QIR line 1723
+CCX q0, q12, q37    ; lowered from QIR line 1724
+CCX q0, q13, q12    ; lowered from QIR line 1725
+CCX q0, q12, q6    ; lowered from QIR line 1726
+CCX q0, q10, q37    ; lowered from QIR line 1727
+CCX q5, q37, q12    ; lowered from QIR line 1728
+CCX q0, q10, q37    ; lowered from QIR line 1729
+CCX q0, q12, q10    ; lowered from QIR line 1730
+CCX q0, q10, q5    ; lowered from QIR line 1731
+CCX q1, q17, q5    ; lowered from QIR line 1732
+CCX q1, q17, q10    ; lowered from QIR line 1733
+CCX q1, q10, q37    ; lowered from QIR line 1734
+CCX q5, q37, q17    ; lowered from QIR line 1735
+CCX q1, q10, q37    ; lowered from QIR line 1736
+CCX q1, q18, q6    ; lowered from QIR line 1737
+CCX q1, q18, q17    ; lowered from QIR line 1738
+CCX q1, q17, q37    ; lowered from QIR line 1739
+CCX q6, q37, q18    ; lowered from QIR line 1740
+CCX q1, q17, q37    ; lowered from QIR line 1741
+CCX q1, q19, q7    ; lowered from QIR line 1742
+CCX q1, q19, q18    ; lowered from QIR line 1743
+CCX q1, q18, q37    ; lowered from QIR line 1744
+CCX q7, q37, q19    ; lowered from QIR line 1745
+CCX q1, q18, q37    ; lowered from QIR line 1746
+CCX q1, q20, q8    ; lowered from QIR line 1747
+CCX q1, q20, q19    ; lowered from QIR line 1748
+CCX q1, q19, q37    ; lowered from QIR line 1749
+CCX q8, q37, q20    ; lowered from QIR line 1750
+CCX q1, q19, q37    ; lowered from QIR line 1751
+CCX q1, q21, q9    ; lowered from QIR line 1752
+CCX q1, q21, q20    ; lowered from QIR line 1753
+CCX q1, q20, q37    ; lowered from QIR line 1754
+CCX q9, q37, q21    ; lowered from QIR line 1755
+CCX q1, q20, q37    ; lowered from QIR line 1756
+CCX q1, q21, q11    ; lowered from QIR line 1757
+CCX q1, q20, q37    ; lowered from QIR line 1758
+CCX q9, q37, q21    ; lowered from QIR line 1759
+CCX q1, q20, q37    ; lowered from QIR line 1760
+CCX q1, q21, q20    ; lowered from QIR line 1761
+CCX q1, q20, q9    ; lowered from QIR line 1762
+CCX q1, q19, q37    ; lowered from QIR line 1763
+CCX q8, q37, q20    ; lowered from QIR line 1764
+CCX q1, q19, q37    ; lowered from QIR line 1765
+CCX q1, q20, q19    ; lowered from QIR line 1766
+CCX q1, q19, q8    ; lowered from QIR line 1767
+CCX q1, q18, q37    ; lowered from QIR line 1768
+CCX q7, q37, q19    ; lowered from QIR line 1769
+CCX q1, q18, q37    ; lowered from QIR line 1770
+CCX q1, q19, q18    ; lowered from QIR line 1771
+CCX q1, q18, q7    ; lowered from QIR line 1772
+CCX q1, q17, q37    ; lowered from QIR line 1773
+CCX q6, q37, q18    ; lowered from QIR line 1774
+CCX q1, q17, q37    ; lowered from QIR line 1775
+CCX q1, q18, q17    ; lowered from QIR line 1776
+CCX q1, q17, q6    ; lowered from QIR line 1777
+CCX q1, q10, q37    ; lowered from QIR line 1778
+CCX q5, q37, q17    ; lowered from QIR line 1779
+CCX q1, q10, q37    ; lowered from QIR line 1780
+CCX q1, q17, q10    ; lowered from QIR line 1781
+CCX q1, q10, q5    ; lowered from QIR line 1782
+CCX q2, q22, q5    ; lowered from QIR line 1783
+CCX q2, q22, q10    ; lowered from QIR line 1784
+CCX q2, q10, q37    ; lowered from QIR line 1785
+CCX q5, q37, q22    ; lowered from QIR line 1786
+CCX q2, q10, q37    ; lowered from QIR line 1787
+CCX q2, q23, q6    ; lowered from QIR line 1788
+CCX q2, q23, q22    ; lowered from QIR line 1789
+CCX q2, q22, q37    ; lowered from QIR line 1790
+CCX q6, q37, q23    ; lowered from QIR line 1791
+CCX q2, q22, q37    ; lowered from QIR line 1792
+CCX q2, q24, q7    ; lowered from QIR line 1793
+CCX q2, q24, q23    ; lowered from QIR line 1794
+CCX q2, q23, q37    ; lowered from QIR line 1795
+CCX q7, q37, q24    ; lowered from QIR line 1796
+CCX q2, q23, q37    ; lowered from QIR line 1797
+CCX q2, q25, q8    ; lowered from QIR line 1798
+CCX q2, q25, q24    ; lowered from QIR line 1799
+CCX q2, q24, q37    ; lowered from QIR line 1800
+CCX q8, q37, q25    ; lowered from QIR line 1801
+CCX q2, q24, q37    ; lowered from QIR line 1802
+CCX q2, q26, q9    ; lowered from QIR line 1803
+CCX q2, q26, q25    ; lowered from QIR line 1804
+CCX q2, q25, q37    ; lowered from QIR line 1805
+CCX q9, q37, q26    ; lowered from QIR line 1806
+CCX q2, q25, q37    ; lowered from QIR line 1807
+CCX q2, q26, q11    ; lowered from QIR line 1808
+CCX q2, q25, q37    ; lowered from QIR line 1809
+CCX q9, q37, q26    ; lowered from QIR line 1810
+CCX q2, q25, q37    ; lowered from QIR line 1811
+CCX q2, q26, q25    ; lowered from QIR line 1812
+CCX q2, q25, q9    ; lowered from QIR line 1813
+CCX q2, q24, q37    ; lowered from QIR line 1814
+CCX q8, q37, q25    ; lowered from QIR line 1815
+CCX q2, q24, q37    ; lowered from QIR line 1816
+CCX q2, q25, q24    ; lowered from QIR line 1817
+CCX q2, q24, q8    ; lowered from QIR line 1818
+CCX q2, q23, q37    ; lowered from QIR line 1819
+CCX q7, q37, q24    ; lowered from QIR line 1820
+CCX q2, q23, q37    ; lowered from QIR line 1821
+CCX q2, q24, q23    ; lowered from QIR line 1822
+CCX q2, q23, q7    ; lowered from QIR line 1823
+CCX q2, q22, q37    ; lowered from QIR line 1824
+CCX q6, q37, q23    ; lowered from QIR line 1825
+CCX q2, q22, q37    ; lowered from QIR line 1826
+CCX q2, q23, q22    ; lowered from QIR line 1827
+CCX q2, q22, q6    ; lowered from QIR line 1828
+CCX q2, q10, q37    ; lowered from QIR line 1829
+CCX q5, q37, q22    ; lowered from QIR line 1830
+CCX q2, q10, q37    ; lowered from QIR line 1831
+CCX q2, q22, q10    ; lowered from QIR line 1832
+CCX q2, q10, q5    ; lowered from QIR line 1833
+CCX q3, q27, q5    ; lowered from QIR line 1834
+CCX q3, q27, q10    ; lowered from QIR line 1835
+CCX q3, q10, q37    ; lowered from QIR line 1836
+CCX q5, q37, q27    ; lowered from QIR line 1837
+CCX q3, q10, q37    ; lowered from QIR line 1838
+CCX q3, q28, q6    ; lowered from QIR line 1839
+CCX q3, q28, q27    ; lowered from QIR line 1840
+CCX q3, q27, q37    ; lowered from QIR line 1841
+CCX q6, q37, q28    ; lowered from QIR line 1842
+CCX q3, q27, q37    ; lowered from QIR line 1843
+CCX q3, q29, q7    ; lowered from QIR line 1844
+CCX q3, q29, q28    ; lowered from QIR line 1845
+CCX q3, q28, q37    ; lowered from QIR line 1846
+CCX q7, q37, q29    ; lowered from QIR line 1847
+CCX q3, q28, q37    ; lowered from QIR line 1848
+CCX q3, q30, q8    ; lowered from QIR line 1849
+CCX q3, q30, q29    ; lowered from QIR line 1850
+CCX q3, q29, q37    ; lowered from QIR line 1851
+CCX q8, q37, q30    ; lowered from QIR line 1852
+CCX q3, q29, q37    ; lowered from QIR line 1853
+CCX q3, q31, q9    ; lowered from QIR line 1854
+CCX q3, q31, q30    ; lowered from QIR line 1855
+CCX q3, q30, q37    ; lowered from QIR line 1856
+CCX q9, q37, q31    ; lowered from QIR line 1857
+CCX q3, q30, q37    ; lowered from QIR line 1858
+CCX q3, q31, q11    ; lowered from QIR line 1859
+CCX q3, q30, q37    ; lowered from QIR line 1860
+CCX q9, q37, q31    ; lowered from QIR line 1861
+CCX q3, q30, q37    ; lowered from QIR line 1862
+CCX q3, q31, q30    ; lowered from QIR line 1863
+CCX q3, q30, q9    ; lowered from QIR line 1864
+CCX q3, q29, q37    ; lowered from QIR line 1865
+CCX q8, q37, q30    ; lowered from QIR line 1866
+CCX q3, q29, q37    ; lowered from QIR line 1867
+CCX q3, q30, q29    ; lowered from QIR line 1868
+CCX q3, q29, q8    ; lowered from QIR line 1869
+CCX q3, q28, q37    ; lowered from QIR line 1870
+CCX q7, q37, q29    ; lowered from QIR line 1871
+CCX q3, q28, q37    ; lowered from QIR line 1872
+CCX q3, q29, q28    ; lowered from QIR line 1873
+CCX q3, q28, q7    ; lowered from QIR line 1874
+CCX q3, q27, q37    ; lowered from QIR line 1875
+CCX q6, q37, q28    ; lowered from QIR line 1876
+CCX q3, q27, q37    ; lowered from QIR line 1877
+CCX q3, q28, q27    ; lowered from QIR line 1878
+CCX q3, q27, q6    ; lowered from QIR line 1879
+CCX q3, q10, q37    ; lowered from QIR line 1880
+CCX q5, q37, q27    ; lowered from QIR line 1881
+CCX q3, q10, q37    ; lowered from QIR line 1882
+CCX q3, q27, q10    ; lowered from QIR line 1883
+CCX q3, q10, q5    ; lowered from QIR line 1884
+CCX q4, q32, q5    ; lowered from QIR line 1885
+CCX q4, q32, q10    ; lowered from QIR line 1886
+CCX q4, q10, q37    ; lowered from QIR line 1887
+CCX q5, q37, q32    ; lowered from QIR line 1888
+CCX q4, q10, q37    ; lowered from QIR line 1889
+CCX q4, q33, q6    ; lowered from QIR line 1890
+CCX q4, q33, q32    ; lowered from QIR line 1891
+CCX q4, q32, q37    ; lowered from QIR line 1892
+CCX q6, q37, q33    ; lowered from QIR line 1893
+CCX q4, q32, q37    ; lowered from QIR line 1894
+CCX q4, q34, q7    ; lowered from QIR line 1895
+CCX q4, q34, q33    ; lowered from QIR line 1896
+CCX q4, q33, q37    ; lowered from QIR line 1897
+CCX q7, q37, q34    ; lowered from QIR line 1898
+CCX q4, q33, q37    ; lowered from QIR line 1899
+CCX q4, q35, q8    ; lowered from QIR line 1900
+CCX q4, q35, q34    ; lowered from QIR line 1901
+CCX q4, q34, q37    ; lowered from QIR line 1902
+CCX q8, q37, q35    ; lowered from QIR line 1903
+CCX q4, q34, q37    ; lowered from QIR line 1904
+CCX q4, q36, q9    ; lowered from QIR line 1905
+CCX q4, q36, q35    ; lowered from QIR line 1906
+CCX q4, q35, q37    ; lowered from QIR line 1907
+CCX q9, q37, q36    ; lowered from QIR line 1908
+CCX q4, q35, q37    ; lowered from QIR line 1909
+CCX q4, q36, q11    ; lowered from QIR line 1910
+CCX q4, q35, q37    ; lowered from QIR line 1911
+CCX q9, q37, q36    ; lowered from QIR line 1912
+CCX q4, q35, q37    ; lowered from QIR line 1913
+CCX q4, q36, q35    ; lowered from QIR line 1914
+CCX q4, q35, q9    ; lowered from QIR line 1915
+CCX q4, q34, q37    ; lowered from QIR line 1916
+CCX q8, q37, q35    ; lowered from QIR line 1917
+CCX q4, q34, q37    ; lowered from QIR line 1918
+CCX q4, q35, q34    ; lowered from QIR line 1919
+CCX q4, q34, q8    ; lowered from QIR line 1920
+CCX q4, q33, q37    ; lowered from QIR line 1921
+CCX q7, q37, q34    ; lowered from QIR line 1922
+CCX q4, q33, q37    ; lowered from QIR line 1923
+CCX q4, q34, q33    ; lowered from QIR line 1924
+CCX q4, q33, q7    ; lowered from QIR line 1925
+CCX q4, q32, q37    ; lowered from QIR line 1926
+CCX q6, q37, q33    ; lowered from QIR line 1927
+CCX q4, q32, q37    ; lowered from QIR line 1928
+CCX q4, q33, q32    ; lowered from QIR line 1929
+CCX q4, q32, q6    ; lowered from QIR line 1930
+CCX q4, q10, q37    ; lowered from QIR line 1931
+CCX q5, q37, q32    ; lowered from QIR line 1932
+CCX q4, q10, q37    ; lowered from QIR line 1933
+CCX q4, q32, q10    ; lowered from QIR line 1934
+CCX q4, q10, q5    ; lowered from QIR line 1935
+PAR {
+  X q5    ; lowered from QIR line 1936
+  X q6    ; lowered from QIR line 1937
+  X q7    ; lowered from QIR line 1938
+  X q9    ; lowered from QIR line 1939
+}
+SYNC
+PAR {
+  CCX q5, q6, q37    ; lowered from QIR line 1940
+  CCX q7, q8, q38    ; lowered from QIR line 1941
+  H q9    ; lowered from QIR line 1942
+}
+SYNC
+CCX q38, q37, q9    ; lowered from QIR line 1943
+PAR {
+  H q9    ; lowered from QIR line 1944
+  CCX q7, q8, q38    ; lowered from QIR line 1945
+  CCX q5, q6, q37    ; lowered from QIR line 1946
+}
+SYNC
+PAR {
+  X q5    ; lowered from QIR line 1947
+  X q6    ; lowered from QIR line 1948
+  X q7    ; lowered from QIR line 1949
+  X q9    ; lowered from QIR line 1950
+}
+SYNC
+CCX q4, q10, q5    ; lowered from QIR line 1951
+CCX q4, q32, q10    ; lowered from QIR line 1952
+CCX q4, q10, q37    ; lowered from QIR line 1953
+CCX q5, q37, q32    ; lowered from QIR line 1954
+CCX q4, q10, q37    ; lowered from QIR line 1955
+CCX q4, q32, q6    ; lowered from QIR line 1956
+CCX q4, q33, q32    ; lowered from QIR line 1957
+CCX q4, q32, q37    ; lowered from QIR line 1958
+CCX q6, q37, q33    ; lowered from QIR line 1959
+CCX q4, q32, q37    ; lowered from QIR line 1960
+CCX q4, q33, q7    ; lowered from QIR line 1961
+CCX q4, q34, q33    ; lowered from QIR line 1962
+CCX q4, q33, q37    ; lowered from QIR line 1963
+CCX q7, q37, q34    ; lowered from QIR line 1964
+CCX q4, q33, q37    ; lowered from QIR line 1965
+CCX q4, q34, q8    ; lowered from QIR line 1966
+CCX q4, q35, q34    ; lowered from QIR line 1967
+CCX q4, q34, q37    ; lowered from QIR line 1968
+CCX q8, q37, q35    ; lowered from QIR line 1969
+CCX q4, q34, q37    ; lowered from QIR line 1970
+CCX q4, q35, q9    ; lowered from QIR line 1971
+CCX q4, q36, q35    ; lowered from QIR line 1972
+CCX q4, q35, q37    ; lowered from QIR line 1973
+CCX q9, q37, q36    ; lowered from QIR line 1974
+CCX q4, q35, q37    ; lowered from QIR line 1975
+CCX q4, q36, q11    ; lowered from QIR line 1976
+CCX q4, q35, q37    ; lowered from QIR line 1977
+CCX q9, q37, q36    ; lowered from QIR line 1978
+CCX q4, q35, q37    ; lowered from QIR line 1979
+CCX q4, q36, q35    ; lowered from QIR line 1980
+CCX q4, q36, q9    ; lowered from QIR line 1981
+CCX q4, q34, q37    ; lowered from QIR line 1982
+CCX q8, q37, q35    ; lowered from QIR line 1983
+CCX q4, q34, q37    ; lowered from QIR line 1984
+CCX q4, q35, q34    ; lowered from QIR line 1985
+CCX q4, q35, q8    ; lowered from QIR line 1986
+CCX q4, q33, q37    ; lowered from QIR line 1987
+CCX q7, q37, q34    ; lowered from QIR line 1988
+CCX q4, q33, q37    ; lowered from QIR line 1989
+CCX q4, q34, q33    ; lowered from QIR line 1990
+CCX q4, q34, q7    ; lowered from QIR line 1991
+CCX q4, q32, q37    ; lowered from QIR line 1992
+CCX q6, q37, q33    ; lowered from QIR line 1993
+CCX q4, q32, q37    ; lowered from QIR line 1994
+CCX q4, q33, q32    ; lowered from QIR line 1995
+CCX q4, q33, q6    ; lowered from QIR line 1996
+CCX q4, q10, q37    ; lowered from QIR line 1997
+CCX q5, q37, q32    ; lowered from QIR line 1998
+CCX q4, q10, q37    ; lowered from QIR line 1999
+CCX q4, q32, q10    ; lowered from QIR line 2000
+CCX q4, q32, q5    ; lowered from QIR line 2001
+CCX q3, q10, q5    ; lowered from QIR line 2002
+CCX q3, q27, q10    ; lowered from QIR line 2003
+CCX q3, q10, q37    ; lowered from QIR line 2004
+CCX q5, q37, q27    ; lowered from QIR line 2005
+CCX q3, q10, q37    ; lowered from QIR line 2006
+CCX q3, q27, q6    ; lowered from QIR line 2007
+CCX q3, q28, q27    ; lowered from QIR line 2008
+CCX q3, q27, q37    ; lowered from QIR line 2009
+CCX q6, q37, q28    ; lowered from QIR line 2010
+CCX q3, q27, q37    ; lowered from QIR line 2011
+CCX q3, q28, q7    ; lowered from QIR line 2012
+CCX q3, q29, q28    ; lowered from QIR line 2013
+CCX q3, q28, q37    ; lowered from QIR line 2014
+CCX q7, q37, q29    ; lowered from QIR line 2015
+CCX q3, q28, q37    ; lowered from QIR line 2016
+CCX q3, q29, q8    ; lowered from QIR line 2017
+CCX q3, q30, q29    ; lowered from QIR line 2018
+CCX q3, q29, q37    ; lowered from QIR line 2019
+CCX q8, q37, q30    ; lowered from QIR line 2020
+CCX q3, q29, q37    ; lowered from QIR line 2021
+CCX q3, q30, q9    ; lowered from QIR line 2022
+CCX q3, q31, q30    ; lowered from QIR line 2023
+CCX q3, q30, q37    ; lowered from QIR line 2024
+CCX q9, q37, q31    ; lowered from QIR line 2025
+CCX q3, q30, q37    ; lowered from QIR line 2026
+CCX q3, q31, q11    ; lowered from QIR line 2027
+CCX q3, q30, q37    ; lowered from QIR line 2028
+CCX q9, q37, q31    ; lowered from QIR line 2029
+CCX q3, q30, q37    ; lowered from QIR line 2030
+CCX q3, q31, q30    ; lowered from QIR line 2031
+CCX q3, q31, q9    ; lowered from QIR line 2032
+CCX q3, q29, q37    ; lowered from QIR line 2033
+CCX q8, q37, q30    ; lowered from QIR line 2034
+CCX q3, q29, q37    ; lowered from QIR line 2035
+CCX q3, q30, q29    ; lowered from QIR line 2036
+CCX q3, q30, q8    ; lowered from QIR line 2037
+CCX q3, q28, q37    ; lowered from QIR line 2038
+CCX q7, q37, q29    ; lowered from QIR line 2039
+CCX q3, q28, q37    ; lowered from QIR line 2040
+CCX q3, q29, q28    ; lowered from QIR line 2041
+CCX q3, q29, q7    ; lowered from QIR line 2042
+CCX q3, q27, q37    ; lowered from QIR line 2043
+CCX q6, q37, q28    ; lowered from QIR line 2044
+CCX q3, q27, q37    ; lowered from QIR line 2045
+CCX q3, q28, q27    ; lowered from QIR line 2046
+CCX q3, q28, q6    ; lowered from QIR line 2047
+CCX q3, q10, q37    ; lowered from QIR line 2048
+CCX q5, q37, q27    ; lowered from QIR line 2049
+CCX q3, q10, q37    ; lowered from QIR line 2050
+CCX q3, q27, q10    ; lowered from QIR line 2051
+CCX q3, q27, q5    ; lowered from QIR line 2052
+CCX q2, q10, q5    ; lowered from QIR line 2053
+CCX q2, q22, q10    ; lowered from QIR line 2054
+CCX q2, q10, q37    ; lowered from QIR line 2055
+CCX q5, q37, q22    ; lowered from QIR line 2056
+CCX q2, q10, q37    ; lowered from QIR line 2057
+CCX q2, q22, q6    ; lowered from QIR line 2058
+CCX q2, q23, q22    ; lowered from QIR line 2059
+CCX q2, q22, q37    ; lowered from QIR line 2060
+CCX q6, q37, q23    ; lowered from QIR line 2061
+CCX q2, q22, q37    ; lowered from QIR line 2062
+CCX q2, q23, q7    ; lowered from QIR line 2063
+CCX q2, q24, q23    ; lowered from QIR line 2064
+CCX q2, q23, q37    ; lowered from QIR line 2065
+CCX q7, q37, q24    ; lowered from QIR line 2066
+CCX q2, q23, q37    ; lowered from QIR line 2067
+CCX q2, q24, q8    ; lowered from QIR line 2068
+CCX q2, q25, q24    ; lowered from QIR line 2069
+CCX q2, q24, q37    ; lowered from QIR line 2070
+CCX q8, q37, q25    ; lowered from QIR line 2071
+CCX q2, q24, q37    ; lowered from QIR line 2072
+CCX q2, q25, q9    ; lowered from QIR line 2073
+CCX q2, q26, q25    ; lowered from QIR line 2074
+CCX q2, q25, q37    ; lowered from QIR line 2075
+CCX q9, q37, q26    ; lowered from QIR line 2076
+CCX q2, q25, q37    ; lowered from QIR line 2077
+CCX q2, q26, q11    ; lowered from QIR line 2078
+CCX q2, q25, q37    ; lowered from QIR line 2079
+CCX q9, q37, q26    ; lowered from QIR line 2080
+CCX q2, q25, q37    ; lowered from QIR line 2081
+CCX q2, q26, q25    ; lowered from QIR line 2082
+CCX q2, q26, q9    ; lowered from QIR line 2083
+CCX q2, q24, q37    ; lowered from QIR line 2084
+CCX q8, q37, q25    ; lowered from QIR line 2085
+CCX q2, q24, q37    ; lowered from QIR line 2086
+CCX q2, q25, q24    ; lowered from QIR line 2087
+CCX q2, q25, q8    ; lowered from QIR line 2088
+CCX q2, q23, q37    ; lowered from QIR line 2089
+CCX q7, q37, q24    ; lowered from QIR line 2090
+CCX q2, q23, q37    ; lowered from QIR line 2091
+CCX q2, q24, q23    ; lowered from QIR line 2092
+CCX q2, q24, q7    ; lowered from QIR line 2093
+CCX q2, q22, q37    ; lowered from QIR line 2094
+CCX q6, q37, q23    ; lowered from QIR line 2095
+CCX q2, q22, q37    ; lowered from QIR line 2096
+CCX q2, q23, q22    ; lowered from QIR line 2097
+CCX q2, q23, q6    ; lowered from QIR line 2098
+CCX q2, q10, q37    ; lowered from QIR line 2099
+CCX q5, q37, q22    ; lowered from QIR line 2100
+CCX q2, q10, q37    ; lowered from QIR line 2101
+CCX q2, q22, q10    ; lowered from QIR line 2102
+CCX q2, q22, q5    ; lowered from QIR line 2103
+CCX q1, q10, q5    ; lowered from QIR line 2104
+CCX q1, q17, q10    ; lowered from QIR line 2105
+CCX q1, q10, q37    ; lowered from QIR line 2106
+CCX q5, q37, q17    ; lowered from QIR line 2107
+CCX q1, q10, q37    ; lowered from QIR line 2108
+CCX q1, q17, q6    ; lowered from QIR line 2109
+CCX q1, q18, q17    ; lowered from QIR line 2110
+CCX q1, q17, q37    ; lowered from QIR line 2111
+CCX q6, q37, q18    ; lowered from QIR line 2112
+CCX q1, q17, q37    ; lowered from QIR line 2113
+CCX q1, q18, q7    ; lowered from QIR line 2114
+CCX q1, q19, q18    ; lowered from QIR line 2115
+CCX q1, q18, q37    ; lowered from QIR line 2116
+CCX q7, q37, q19    ; lowered from QIR line 2117
+CCX q1, q18, q37    ; lowered from QIR line 2118
+CCX q1, q19, q8    ; lowered from QIR line 2119
+CCX q1, q20, q19    ; lowered from QIR line 2120
+CCX q1, q19, q37    ; lowered from QIR line 2121
+CCX q8, q37, q20    ; lowered from QIR line 2122
+CCX q1, q19, q37    ; lowered from QIR line 2123
+CCX q1, q20, q9    ; lowered from QIR line 2124
+CCX q1, q21, q20    ; lowered from QIR line 2125
+CCX q1, q20, q37    ; lowered from QIR line 2126
+CCX q9, q37, q21    ; lowered from QIR line 2127
+CCX q1, q20, q37    ; lowered from QIR line 2128
+CCX q1, q21, q11    ; lowered from QIR line 2129
+CCX q1, q20, q37    ; lowered from QIR line 2130
+CCX q9, q37, q21    ; lowered from QIR line 2131
+CCX q1, q20, q37    ; lowered from QIR line 2132
+CCX q1, q21, q20    ; lowered from QIR line 2133
+CCX q1, q21, q9    ; lowered from QIR line 2134
+CCX q1, q19, q37    ; lowered from QIR line 2135
+CCX q8, q37, q20    ; lowered from QIR line 2136
+CCX q1, q19, q37    ; lowered from QIR line 2137
+CCX q1, q20, q19    ; lowered from QIR line 2138
+CCX q1, q20, q8    ; lowered from QIR line 2139
+CCX q1, q18, q37    ; lowered from QIR line 2140
+CCX q7, q37, q19    ; lowered from QIR line 2141
+CCX q1, q18, q37    ; lowered from QIR line 2142
+CCX q1, q19, q18    ; lowered from QIR line 2143
+CCX q1, q19, q7    ; lowered from QIR line 2144
+CCX q1, q17, q37    ; lowered from QIR line 2145
+CCX q6, q37, q18    ; lowered from QIR line 2146
+CCX q1, q17, q37    ; lowered from QIR line 2147
+CCX q1, q18, q17    ; lowered from QIR line 2148
+CCX q1, q18, q6    ; lowered from QIR line 2149
+CCX q1, q10, q37    ; lowered from QIR line 2150
+CCX q5, q37, q17    ; lowered from QIR line 2151
+CCX q1, q10, q37    ; lowered from QIR line 2152
+CCX q1, q17, q10    ; lowered from QIR line 2153
+CCX q1, q17, q5    ; lowered from QIR line 2154
+CCX q0, q10, q5    ; lowered from QIR line 2155
+CCX q0, q12, q10    ; lowered from QIR line 2156
+CCX q0, q10, q37    ; lowered from QIR line 2157
+CCX q5, q37, q12    ; lowered from QIR line 2158
+CCX q0, q10, q37    ; lowered from QIR line 2159
+CCX q0, q12, q6    ; lowered from QIR line 2160
+CCX q0, q13, q12    ; lowered from QIR line 2161
+CCX q0, q12, q37    ; lowered from QIR line 2162
+CCX q6, q37, q13    ; lowered from QIR line 2163
+CCX q0, q12, q37    ; lowered from QIR line 2164
+CCX q0, q13, q7    ; lowered from QIR line 2165
+CCX q0, q14, q13    ; lowered from QIR line 2166
+CCX q0, q13, q37    ; lowered from QIR line 2167
+CCX q7, q37, q14    ; lowered from QIR line 2168
+CCX q0, q13, q37    ; lowered from QIR line 2169
+CCX q0, q14, q8    ; lowered from QIR line 2170
+CCX q0, q15, q14    ; lowered from QIR line 2171
+CCX q0, q14, q37    ; lowered from QIR line 2172
+CCX q8, q37, q15    ; lowered from QIR line 2173
+CCX q0, q14, q37    ; lowered from QIR line 2174
+CCX q0, q15, q9    ; lowered from QIR line 2175
+CCX q0, q16, q15    ; lowered from QIR line 2176
+CCX q0, q15, q37    ; lowered from QIR line 2177
+CCX q9, q37, q16    ; lowered from QIR line 2178
+CCX q0, q15, q37    ; lowered from QIR line 2179
+CCX q0, q16, q11    ; lowered from QIR line 2180
+CCX q0, q15, q37    ; lowered from QIR line 2181
+CCX q9, q37, q16    ; lowered from QIR line 2182
+CCX q0, q15, q37    ; lowered from QIR line 2183
+CCX q0, q16, q15    ; lowered from QIR line 2184
+CCX q0, q16, q9    ; lowered from QIR line 2185
+CCX q0, q14, q37    ; lowered from QIR line 2186
+CCX q8, q37, q15    ; lowered from QIR line 2187
+CCX q0, q14, q37    ; lowered from QIR line 2188
+CCX q0, q15, q14    ; lowered from QIR line 2189
+CCX q0, q15, q8    ; lowered from QIR line 2190
+CCX q0, q13, q37    ; lowered from QIR line 2191
+CCX q7, q37, q14    ; lowered from QIR line 2192
+CCX q0, q13, q37    ; lowered from QIR line 2193
+CCX q0, q14, q13    ; lowered from QIR line 2194
+CCX q0, q14, q7    ; lowered from QIR line 2195
+CCX q0, q12, q37    ; lowered from QIR line 2196
+CCX q6, q37, q13    ; lowered from QIR line 2197
+CCX q0, q12, q37    ; lowered from QIR line 2198
+CCX q0, q13, q12    ; lowered from QIR line 2199
+CCX q0, q13, q6    ; lowered from QIR line 2200
+CCX q0, q10, q37    ; lowered from QIR line 2201
+CCX q5, q37, q12    ; lowered from QIR line 2202
+CCX q0, q10, q37    ; lowered from QIR line 2203
+CCX q0, q12, q10    ; lowered from QIR line 2204
+CCX q0, q12, q5    ; lowered from QIR line 2205
+PAR {
+  H q0    ; lowered from QIR line 2206
+  H q1    ; lowered from QIR line 2207
+  H q2    ; lowered from QIR line 2208
+  H q3    ; lowered from QIR line 2209
+  H q4    ; lowered from QIR line 2210
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 2211
+  X q1    ; lowered from QIR line 2212
+  X q2    ; lowered from QIR line 2213
+  X q3    ; lowered from QIR line 2214
+  X q4    ; lowered from QIR line 2215
+}
+SYNC
+PAR {
+  CCX q0, q1, q37    ; lowered from QIR line 2216
+  CCX q2, q3, q38    ; lowered from QIR line 2217
+  H q4    ; lowered from QIR line 2218
+}
+SYNC
+CCX q38, q37, q4    ; lowered from QIR line 2219
+PAR {
+  H q4    ; lowered from QIR line 2220
+  CCX q2, q3, q38    ; lowered from QIR line 2221
+  CCX q0, q1, q37    ; lowered from QIR line 2222
+}
+SYNC
+PAR {
+  X q0    ; lowered from QIR line 2223
+  X q1    ; lowered from QIR line 2224
+  X q2    ; lowered from QIR line 2225
+  X q3    ; lowered from QIR line 2226
+  X q4    ; lowered from QIR line 2227
+}
+SYNC
+PAR {
+  H q0    ; lowered from QIR line 2228
+  H q1    ; lowered from QIR line 2229
+  H q2    ; lowered from QIR line 2230
+  H q3    ; lowered from QIR line 2231
+  H q4    ; lowered from QIR line 2232
+}
+SYNC
+MEASURE q0, r0    ; measurement lowered from QIR line 2233
+MEASURE q1, r1    ; measurement lowered from QIR line 2240
+MEASURE q2, r2    ; measurement lowered from QIR line 2248
+MEASURE q3, r3    ; measurement lowered from QIR line 2256
+MEASURE q4, r4    ; measurement lowered from QIR line 2264
+RESET q0    ; reset lowered from QIR line 2272
+RESET q1    ; reset lowered from QIR line 2273
+RESET q2    ; reset lowered from QIR line 2274
+RESET q3    ; reset lowered from QIR line 2275
+RESET q4    ; reset lowered from QIR line 2276
+RESET q5    ; reset lowered from QIR line 2277
+RESET q6    ; reset lowered from QIR line 2278
+RESET q7    ; reset lowered from QIR line 2279
+RESET q8    ; reset lowered from QIR line 2280
+RESET q9    ; reset lowered from QIR line 2281
+RESET q10    ; reset lowered from QIR line 2282
+RESET q11    ; reset lowered from QIR line 2283
+RESET q12    ; reset lowered from QIR line 2284
+RESET q13    ; reset lowered from QIR line 2285
+RESET q14    ; reset lowered from QIR line 2286
+RESET q15    ; reset lowered from QIR line 2287
+RESET q16    ; reset lowered from QIR line 2288
+RESET q17    ; reset lowered from QIR line 2289
+RESET q18    ; reset lowered from QIR line 2290
+RESET q19    ; reset lowered from QIR line 2291
+RESET q20    ; reset lowered from QIR line 2292
+RESET q21    ; reset lowered from QIR line 2293
+RESET q22    ; reset lowered from QIR line 2294
+RESET q23    ; reset lowered from QIR line 2295
+RESET q24    ; reset lowered from QIR line 2296
+RESET q25    ; reset lowered from QIR line 2297
+RESET q26    ; reset lowered from QIR line 2298
+RESET q27    ; reset lowered from QIR line 2299
+RESET q28    ; reset lowered from QIR line 2300
+RESET q29    ; reset lowered from QIR line 2301
+RESET q30    ; reset lowered from QIR line 2302
+RESET q31    ; reset lowered from QIR line 2303
+RESET q32    ; reset lowered from QIR line 2304
+RESET q33    ; reset lowered from QIR line 2305
+RESET q34    ; reset lowered from QIR line 2306
+RESET q35    ; reset lowered from QIR line 2307
+RESET q36    ; reset lowered from QIR line 2308
